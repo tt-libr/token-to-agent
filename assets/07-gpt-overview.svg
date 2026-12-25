@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="778" viewBox="0 0 640 778" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="778" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">一句话从进去到出来</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-0.5B 读「《三体》是刘慈欣写的」，括号里是真实的形状</text>
+<rect x="110.0" y="96" width="380" height="58" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="300" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">分词：切成 9 个 token，换成编号</text>
+<text x="300" y="144" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">《 / 三 / 体 / 》/ 是 / 刘 / 慈 / 欣 / 写的</text>
+<line x1="300" y1="156" x2="300" y2="180" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110.0" y="184" width="380" height="58" rx="10" fill="#f6f8fa" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="300" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">查 embedding 表</text>
+<text x="300" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">每个 token 取出一串 896 个数（9 × 896）</text>
+<line x1="300" y1="244" x2="300" y2="268" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110.0" y="272" width="380" height="164" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="300" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">24 层，结构一样，参数各不相同</text>
+<rect x="134.0" y="316" width="332" height="38" rx="10" fill="#ffffff" stroke="#c97a12" stroke-width="1.5"/>
+<text x="154.0" y="341" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">注意力</text>
+<text x="446.0" y="341" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">token 之间交换信息（开会）</text>
+<rect x="134.0" y="362" width="332" height="38" rx="10" fill="#ffffff" stroke="#c97a12" stroke-width="1.5"/>
+<text x="154.0" y="387" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">前馈网络</text>
+<text x="446.0" y="387" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">每个 token 自己消化（回工位）</text>
+<text x="300" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">每层进出都是 9 × 896，形状一直不变</text>
+<line x1="300" y1="438" x2="300" y2="462" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110.0" y="466" width="380" height="58" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="300" y="492" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">取最后一个位置</text>
+<text x="300" y="514" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">「写的」那个位置的 896 个数，已经吸收了整句话</text>
+<line x1="300" y1="526" x2="300" y2="550" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110.0" y="554" width="380" height="58" rx="10" fill="#f6f8fa" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="300" y="580" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">和 embedding 表里每一行比一比</text>
+<text x="300" y="602" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">做 151936 次点积，每个 token 得一个分</text>
+<line x1="300" y1="614" x2="300" y2="638" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110.0" y="642" width="380" height="112" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="300" y="668" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">换成可能性表：下一个 token</text>
+<text x="220.0" y="697" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">科幻</text>
+<rect x="230.0" y="684" width="181.6" height="15" rx="3" fill="#2a8a3e"/>
+<text x="419.6" y="696" text-anchor="start" font-size="12" font-weight="400" fill="#1f2328">45.4%</text>
+<text x="220.0" y="719" text-anchor="end" font-size="13" font-weight="400" fill="#1f2328">哪</text>
+<rect x="230.0" y="706" width="23.6" height="15" rx="3" fill="#a9d5b4"/>
+<text x="261.6" y="718" text-anchor="start" font-size="12" font-weight="400" fill="#1f2328">5.9%</text>
+<text x="220.0" y="741" text-anchor="end" font-size="13" font-weight="400" fill="#1f2328">长</text>
+<rect x="230.0" y="728" width="20.4" height="15" rx="3" fill="#a9d5b4"/>
+<text x="258.4" y="740" text-anchor="start" font-size="12" font-weight="400" fill="#1f2328">5.1%</text>
+<path d="M490.0,213 H520.0 V583 H496.0" fill="none" stroke="#3b6fd8" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ab)"/>
+<text x="534.0" y="398.0" font-size="13" fill="#3b6fd8" font-weight="700" text-anchor="middle" transform="rotate(90 534.0 398.0)">同一张 embedding 表</text>
+</svg>

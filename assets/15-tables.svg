@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="520" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">prompt 改的是可能性表</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-1.5B-Instruct 给留言分类，写第一个 token 时的真实可能性（前 3 名）</text>
+<text x="40.0" y="112.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">留言：上次买的书缺了好几页，怎么办？</text>
+<text x="40.0" y="150.0" text-anchor="start" font-size="14" font-weight="700" fill="#57606a">不给例子：只写「把留言分成找书、预订、投诉、其他」</text>
+<text x="138.0" y="179.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">根据</text>
+<rect x="150.0" y="165.0" width="237.6" height="20.0" rx="3" fill="#8b949e"/>
+<text x="395.6" y="180.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">26.4%</text>
+<text x="138.0" y="207.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">投诉</text>
+<rect x="150.0" y="193.0" width="187.2" height="20.0" rx="3" fill="#8b949e"/>
+<text x="345.2" y="208.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">20.8%</text>
+<text x="138.0" y="235.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">这个</text>
+<rect x="150.0" y="221.0" width="126.0" height="20.0" rx="3" fill="#8b949e"/>
+<text x="284.0" y="236.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">14%</text>
+<text x="150.0" y="262.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">回答：根据您提供的留言内容，可以将该留言分类为……（又写了两句理由）</text>
+<text x="40.0" y="304.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e">先给 4 个「留言：……类别：……」的例子</text>
+<text x="138.0" y="333.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">类别</text>
+<rect x="150.0" y="319.0" width="342.0" height="20.0" rx="3" fill="#2a8a3e"/>
+<text x="500.0" y="334.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">38%</text>
+<text x="138.0" y="361.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">投诉</text>
+<rect x="150.0" y="347.0" width="306.0" height="20.0" rx="3" fill="#2a8a3e"/>
+<text x="464.0" y="362.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">34%</text>
+<text x="138.0" y="389.0" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">找</text>
+<rect x="150.0" y="375.0" width="153.9" height="20.0" rx="3" fill="#2a8a3e"/>
+<text x="311.9" y="390.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">17.1%</text>
+<text x="150.0" y="416.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">回答：类别：投诉</text>
+<rect x="40" y="440" width="560" height="56" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="320.0" y="474.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">给了例子，最可能的续写就变成：照着例子的格式填一个词，然后停下</text>
+</svg>

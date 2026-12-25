@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="702" viewBox="0 0 1000 702" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker></defs>
+<rect width="1000" height="702" rx="16" fill="#ffffff"/>
+<text x="500.0" y="50.0" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">第 3 站：让模型按要求干活，一张图看懂</text>
+<text x="500.0" y="82.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">左边：一个提问从进来到回复的全过程　右边：出了问题该动哪里</text>
+<text x="40.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">一个提问的全过程</text>
+<rect x="40" y="134" width="560" height="44" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="162.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">顾客：周一下午去店里，能买到《三体》吗？</text>
+<line x1="320" y1="178" x2="320" y2="196" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="198" width="560" height="66" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="198" width="6" height="66" rx="3" fill="#3b6fd8"/>
+<text x="62.0" y="225.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① 查询改写</text>
+<rect x="555.0" y="207" width="31.0" height="22" rx="11" fill="#3b6fd8"/>
+<text x="570.5" y="223.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">18</text>
+<text x="62.0" y="250.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">拆成「周一下午营业吗」「《三体》有没有货」</text>
+<line x1="320" y1="264" x2="320" y2="282" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="284" width="560" height="66" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="284" width="6" height="66" rx="3" fill="#3b6fd8"/>
+<text x="62.0" y="311.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 检索</text>
+<rect x="529.5" y="293" width="56.5" height="22" rx="11" fill="#3b6fd8"/>
+<text x="557.8" y="309.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">17·18</text>
+<text x="62.0" y="336.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">混合检索（按意思 + 按字面）→ 重排 → 取前 3 块，过门槛</text>
+<line x1="320" y1="350" x2="320" y2="368" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="370" width="560" height="66" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="370" width="6" height="66" rx="3" fill="#3b6fd8"/>
+<text x="62.0" y="397.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">③ 拼前文</text>
+<rect x="529.5" y="379" width="56.5" height="22" rx="11" fill="#3b6fd8"/>
+<text x="557.8" y="395.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">15·17</text>
+<text x="62.0" y="422.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">系统提示词 + 编好号的资料 + 顾客的问题，全是文字</text>
+<line x1="320" y1="436" x2="320" y2="454" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="456" width="560" height="66" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="40" y="456" width="6" height="66" rx="3" fill="#2a8a3e"/>
+<text x="62.0" y="483.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">④ 模型往下写</text>
+<rect x="555.0" y="465" width="31.0" height="22" rx="11" fill="#2a8a3e"/>
+<text x="570.5" y="481.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">15</text>
+<text x="62.0" y="508.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">照着前文一个字一个字地猜；温度只管怎么抽签</text>
+<line x1="320" y1="522" x2="320" y2="540" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="542" width="560" height="66" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="40" y="542" width="6" height="66" rx="3" fill="#c97a12"/>
+<text x="62.0" y="569.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">⑤ 程序把关</text>
+<rect x="529.5" y="551" width="56.5" height="22" rx="11" fill="#c97a12"/>
+<text x="557.8" y="567.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">16·17</text>
+<text x="62.0" y="594.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">要 JSON 就校验、重试、约束解码；核对出处；没资料就直说</text>
+<line x1="320" y1="608" x2="320" y2="626" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="628" width="560" height="44" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="656.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">回复：周一店休，不能进店买书。《三体》店里有 3 本，23 元。</text>
+<text x="630.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">出了问题，该动哪里</text>
+<rect x="630" y="134" width="330" height="100" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="630" y="134" width="6" height="100" rx="3" fill="#3b6fd8"/>
+<text x="652.0" y="162.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① 前文</text>
+<rect x="866.0" y="143" width="82.0" height="22" rx="11" fill="#3b6fd8"/>
+<text x="907.0" y="159.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">15·17·18</text>
+<text x="652.0" y="186.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">缺资料、要求没说清</text>
+<text x="652.0" y="205.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">写清楚 prompt、few-shot、RAG</text>
+<text x="652.0" y="224.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">改一段文字就生效</text>
+<rect x="630" y="244" width="330" height="100" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="630" y="244" width="6" height="100" rx="3" fill="#c97a12"/>
+<text x="652.0" y="272.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 外面的程序</text>
+<rect x="917.0" y="253" width="31.0" height="22" rx="11" fill="#c97a12"/>
+<text x="932.5" y="269.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">16</text>
+<text x="652.0" y="296.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">格式不稳、硬信息、权限</text>
+<text x="652.0" y="315.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">结构化输出、校验、门槛、工具</text>
+<text x="652.0" y="334.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">写代码，不碰模型</text>
+<rect x="630" y="354" width="330" height="100" rx="10" fill="#f1ecfb" stroke="#7048c8" stroke-width="1.8"/>
+<rect x="630" y="354" width="6" height="100" rx="3" fill="#7048c8"/>
+<text x="652.0" y="382.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">③ 模型本身</text>
+<rect x="891.5" y="363" width="56.5" height="22" rx="11" fill="#7048c8"/>
+<text x="919.8" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">第 2 站</text>
+<text x="652.0" y="406.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">本事不够、说话方式学不像</text>
+<text x="652.0" y="425.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">换更强的模型；最后才微调</text>
+<text x="652.0" y="444.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">最慢最贵</text>
+<rect x="630" y="464" width="330" height="64" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="650.0" y="490.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">先诊断：把需要的资料手动贴进去</text>
+<text x="650.0" y="513.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">答对了是缺资料；还不对，是要求或本事</text>
+<rect x="630" y="538" width="330" height="134" rx="10" fill="#ffffff" stroke="#cf4a42" stroke-width="1.5"/>
+<rect x="630" y="538" width="6" height="134" rx="3" fill="#cf4a42"/>
+<text x="650.0" y="568.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">贯穿这一站的三句话</text>
+<text x="650.0" y="600.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 模型只会看着前文猜下一个字</text>
+<text x="650.0" y="626.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 把对的东西放进前文，在外面用程序把关</text>
+<text x="650.0" y="652.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 先诊断，从便宜的试起，用测试题量</text>
+</svg>

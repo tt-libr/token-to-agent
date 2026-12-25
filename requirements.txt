@@ -1,0 +1,11 @@
+# 第 1、2 站拆模型、第 3 站 RAG 等实验用到的包（只跑 DeepSeek 实验可以不装）
+# 以下是测试通过的版本
+torch>=2.15
+transformers>=5.27
+tokenizers>=0.23
+safetensors>=0.8
+huggingface_hub>=2.6
+numpy>=2.5
+tiktoken>=0.14
+sentence-transformers>=6.3
+pydantic>=2.14

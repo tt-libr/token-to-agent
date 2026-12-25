@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="586" viewBox="0 0 640 586" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="586" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">温度：抽签之前，先把表调一调</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">「推荐一本科幻小说，一句话说理由。」第一个 token 的真实可能性</text>
+<rect x="40.0" y="98.0" width="14.0" height="14.0" rx="3" fill="#3b6fd8"/>
+<text x="60.0" y="110.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">推荐</text>
+<rect x="112.0" y="98.0" width="14.0" height="14.0" rx="3" fill="#c97a12"/>
+<text x="132.0" y="110.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">我</text>
+<rect x="170.0" y="98.0" width="14.0" height="14.0" rx="3" fill="#2a8a3e"/>
+<text x="190.0" y="110.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">《</text>
+<rect x="228.0" y="98.0" width="14.0" height="14.0" rx="3" fill="#b6bec8"/>
+<text x="248.0" y="110.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">其他 15 万个 token</text>
+<text x="40.0" y="150.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">温度 0.5</text>
+<text x="132.0" y="149.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">保守：差距拉大，几乎只剩第一名</text>
+<rect x="40.0" y="160.0" width="530.9" height="34.0" rx="0" fill="#3b6fd8"/>
+<text x="305.4" y="182.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">推荐 94.8%</text>
+<rect x="570.9" y="160.0" width="19.0" height="34.0" rx="0" fill="#c97a12"/>
+<rect x="589.9" y="160.0" width="10.1" height="34.0" rx="0" fill="#2a8a3e"/>
+<rect x="600.0" y="160.0" width="0.0" height="34.0" rx="0" fill="#b6bec8"/>
+<text x="40.0" y="214.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">top-p = 0.9：从第一名往下加够 90%，要留下 1 个 token</text>
+<text x="40.0" y="256.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">温度 1</text>
+<text x="132.0" y="255.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">原样</text>
+<rect x="40.0" y="266.0" width="397.6" height="34.0" rx="0" fill="#3b6fd8"/>
+<text x="238.8" y="288.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">推荐 71%</text>
+<rect x="437.6" y="266.0" width="75.0" height="34.0" rx="0" fill="#c97a12"/>
+<text x="475.1" y="288.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">我 13.4%</text>
+<rect x="512.6" y="266.0" width="54.3" height="34.0" rx="0" fill="#2a8a3e"/>
+<rect x="567.0" y="266.0" width="33.0" height="34.0" rx="0" fill="#b6bec8"/>
+<text x="40.0" y="320.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">top-p = 0.9：从第一名往下加够 90%，要留下 3 个 token</text>
+<text x="40.0" y="362.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">温度 2</text>
+<text x="132.0" y="361.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">大胆过头：第一名「推荐」只剩 10.2%</text>
+<rect x="40.0" y="372.0" width="57.1" height="34.0" rx="0" fill="#3b6fd8"/>
+<rect x="97.1" y="372.0" width="24.6" height="34.0" rx="0" fill="#c97a12"/>
+<rect x="121.8" y="372.0" width="21.3" height="34.0" rx="0" fill="#2a8a3e"/>
+<rect x="143.0" y="372.0" width="457.0" height="34.0" rx="0" fill="#b6bec8"/>
+<text x="371.5" y="394.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">其他 81.7%</text>
+<text x="40.0" y="426.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">top-p = 0.9：从第一名往下加够 90%，要留下 13599 个 token</text>
+<rect x="40" y="450" width="560" height="112" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="60.0" y="482.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">• 温度 0：不抽签，每次挑第一名。问两次，回答一字不差</text>
+<text x="60.0" y="512.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">• 温度 2 抽一次：「操控卡网憩民愈旺品尝pellier啦……」</text>
+<text x="60.0" y="542.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">• top-p 先砍掉尾巴再抽签：排在很靠后的怪 token，砍掉了就抽不到</text>
+</svg>

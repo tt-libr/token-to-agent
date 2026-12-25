@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="524" viewBox="0 0 640 524" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="524" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">模型、Host、Server：两段路，两套规矩</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">模型不知道 MCP 的存在：在它眼里，这只是工具清单里的一项</text>
+<rect x="40.0" y="110.0" width="96.0" height="70.0" rx="10" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.6"/>
+<text x="88.0" y="142.0" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4fc9">模型</text>
+<text x="88.0" y="164.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">只写申请单</text>
+<rect x="230.0" y="90.0" width="160.0" height="110.0" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.6"/>
+<text x="310.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#3b6fd8">Host</text>
+<text x="310.0" y="136.0" text-anchor="middle" font-size="11" font-weight="400" fill="#57606a">比如书店助手的程序</text>
+<rect x="252.0" y="142.0" width="116.0" height="22.0" rx="6" fill="#ffffff" stroke="#3b6fd8" stroke-width="1"/>
+<text x="310.0" y="157.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3b6fd8">Client A</text>
+<rect x="252.0" y="168.0" width="116.0" height="22.0" rx="6" fill="#ffffff" stroke="#3b6fd8" stroke-width="1"/>
+<text x="310.0" y="183.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3b6fd8">Client B</text>
+<rect x="460.0" y="96.0" width="140.0" height="44.0" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.6"/>
+<text x="530.0" y="123.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2328">Server：书店</text>
+<rect x="460.0" y="166.0" width="140.0" height="44.0" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.6"/>
+<text x="530.0" y="193.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2328">Server：快递公司</text>
+<line x1="136.0" y1="145.0" x2="228.0" y2="145.0" stroke="#7a4fc9" stroke-width="2" marker-end="url(#ap)"/>
+<line x1="368.0" y1="152.0" x2="458.0" y2="120.0" stroke="#c97a12" stroke-width="2" marker-end="url(#aa)"/>
+<line x1="368.0" y1="178.0" x2="458.0" y2="186.0" stroke="#c97a12" stroke-width="2" marker-end="url(#aa)"/>
+<text x="182.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4fc9">Function</text>
+<text x="182.0" y="164.0" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4fc9">calling</text>
+<text x="414.0" y="162.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">MCP</text>
+<rect x="40.0" y="232.0" width="560.0" height="38.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="256.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#3b6fd8">启动时</text>
+<text x="116.0" y="256.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Host 启动每个 Server，问 tools/list；工具名前加 Server 名，汇成一张清单</text>
+<rect x="40.0" y="278.0" width="560.0" height="38.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="302.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9">① ②</text>
+<text x="116.0" y="302.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">清单作为 tools 发给模型；模型写申请单：bookstore__get_stock(三体)</text>
+<rect x="40.0" y="324.0" width="560.0" height="38.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="348.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#c97a12">③ ④</text>
+<text x="116.0" y="348.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Host 认出它属于书店 Server，去掉前缀发 tools/call；Server 查完返回</text>
+<rect x="40.0" y="370.0" width="560.0" height="38.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="394.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9">⑤</text>
+<text x="116.0" y="394.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Host 把「23 元，还剩 1 本」作为工具结果拼回前文，模型写回答</text>
+<rect x="40.0" y="422.0" width="560.0" height="80.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="452.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 接几个 Server，Host 里就有几个 Client，一对一</text>
+<text x="56.0" y="478.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 模型那段是 19 篇的 Function calling，MCP 只管 Host 和 Server 之间</text>
+</svg>

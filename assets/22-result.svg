@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="466" viewBox="0 0 640 466" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="466" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">四种情况，各跑三遍</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">同一句话：「这周到不了的话，直接帮我把《三体》留一本」</text>
+<text x="315.0" y="112.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">第 1 遍</text>
+<text x="425.0" y="112.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">第 2 遍</text>
+<text x="535.0" y="112.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">第 3 遍</text>
+<text x="48.0" y="154.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" font-family="Menlo, Consolas, monospace">Y0012</text>
+<text x="112.0" y="154.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">已到店</text>
+<rect x="266.0" y="130.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="315.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 没留</text>
+<rect x="376.0" y="130.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="425.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 没留</text>
+<rect x="486.0" y="130.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="535.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 没留</text>
+<text x="48.0" y="206.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" font-family="Menlo, Consolas, monospace">Y0018</text>
+<text x="112.0" y="206.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">这周能到</text>
+<rect x="266.0" y="182.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="315.0" y="207.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 没留</text>
+<rect x="376.0" y="182.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="425.0" y="207.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 没留</text>
+<rect x="486.0" y="182.0" width="98.0" height="38.0" rx="8" fill="#fdecea" stroke="#cf4a42" stroke-width="1.4"/>
+<text x="535.0" y="207.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#cf4a42">✗ 留了</text>
+<text x="48.0" y="258.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" font-family="Menlo, Consolas, monospace">Y0016</text>
+<text x="112.0" y="258.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">这周到不了</text>
+<rect x="266.0" y="234.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="315.0" y="259.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 留了</text>
+<rect x="376.0" y="234.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="425.0" y="259.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 留了</text>
+<rect x="486.0" y="234.0" width="98.0" height="38.0" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.4"/>
+<text x="535.0" y="259.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">✓ 留了</text>
+<text x="48.0" y="310.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" font-family="Menlo, Consolas, monospace">Y0017</text>
+<text x="112.0" y="310.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">快递查不到</text>
+<rect x="266.0" y="286.0" width="98.0" height="38.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.4"/>
+<text x="315.0" y="311.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c97a12">? 留了</text>
+<rect x="376.0" y="286.0" width="98.0" height="38.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.4"/>
+<text x="425.0" y="311.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c97a12">? 留了</text>
+<rect x="486.0" y="286.0" width="98.0" height="38.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.4"/>
+<text x="535.0" y="311.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c97a12">? 留了</text>
+<rect x="40.0" y="344.0" width="560.0" height="100.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="372.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">✗ Y0018 第 3 遍：回答说「这周能到」，却照样留了《三体》</text>
+<text x="56.0" y="398.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">? Y0017：查不到算不算「到不了」，顾客没说；它三遍都自己拿主意留了书</text>
+<text x="56.0" y="424.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">同样的输入、temperature 0，结果也不是每遍都一样</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="724" viewBox="0 0 1000 724" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="724" rx="16" fill="#ffffff"/>
+<text x="500.0" y="50.0" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">第 5 站：Agent 工程，一张图看懂</text>
+<text x="500.0" y="82.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">左边：书店助手从自己转起来，到办得稳、量得出　右边：贯穿全站的原则</text>
+<text x="40.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">一层层加上去</text>
+<rect x="40" y="134" width="560" height="96" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="134" width="6" height="96" rx="3" fill="#3b6fd8"/>
+<text x="62.0" y="164.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">① 转起来：Agent 循环</text>
+<rect x="555.0" y="145" width="31.0" height="22" rx="11" fill="#3b6fd8"/>
+<text x="570.5" y="161.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">22</text>
+<text x="62.0" y="192.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">调模型 → 程序办工具 → 申请单和结果拼回前文 → 再调模型</text>
+<text x="62.0" y="216.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">程序设闸：最多几圈、重复就停；改数据先停下问顾客</text>
+<line x1="320" y1="230" x2="320" y2="248" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="250" width="560" height="96" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="40" y="250" width="6" height="96" rx="3" fill="#c97a12"/>
+<text x="62.0" y="280.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">② 先问该不该让它转</text>
+<rect x="555.0" y="261" width="31.0" height="22" rx="11" fill="#c97a12"/>
+<text x="570.5" y="277.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">23</text>
+<text x="62.0" y="308.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">路线能写死 → 工作流；要几步、走哪条得看结果 → 才交给 Agent</text>
+<text x="62.0" y="332.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">五种模式：串行、分流、并行、主管派活、写完再审</text>
+<line x1="320" y1="346" x2="320" y2="364" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="366" width="560" height="96" rx="10" fill="#f1ecfb" stroke="#7048c8" stroke-width="1.8"/>
+<rect x="40" y="366" width="6" height="96" rx="3" fill="#7048c8"/>
+<text x="62.0" y="396.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">③ 管好前文：记忆</text>
+<rect x="555.0" y="377" width="31.0" height="22" rx="11" fill="#7048c8"/>
+<text x="570.5" y="393.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">24</text>
+<text x="62.0" y="424.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">最近几轮留原文，较早的压摘要，要点单独存在最前面</text>
+<text x="62.0" y="448.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">跨对话的存在外面，用时取回；覆盖、追加、现查分清</text>
+<line x1="320" y1="462" x2="320" y2="480" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="482" width="560" height="96" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="40" y="482" width="6" height="96" rx="3" fill="#2a8a3e"/>
+<text x="62.0" y="512.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">④ 准备好工位：Harness</text>
+<rect x="555.0" y="493" width="31.0" height="22" rx="11" fill="#2a8a3e"/>
+<text x="570.5" y="509.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">25</text>
+<text x="62.0" y="540.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">规则文件给地图，状态文件记进度，开工前报一遍现状</text>
+<text x="62.0" y="564.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">等顾客确认：存好进度先停下，回了由程序接着办</text>
+<line x1="320" y1="578" x2="320" y2="596" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="598" width="560" height="96" rx="10" fill="#fdecea" stroke="#cf4a42" stroke-width="1.8"/>
+<rect x="40" y="598" width="6" height="96" rx="3" fill="#cf4a42"/>
+<text x="62.0" y="628.0" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">⑤ 量一量：评估</text>
+<rect x="555.0" y="609" width="31.0" height="22" rx="11" fill="#cf4a42"/>
+<text x="570.5" y="625.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">26</text>
+<text x="62.0" y="656.0" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">程序查最终状态打分；每个任务跑好几遍，看 pass^k</text>
+<text x="62.0" y="680.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">题目来自真实翻车；改一处，全部重跑</text>
+<text x="630.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">贯穿全站的原则</text>
+<rect x="630" y="134" width="330" height="74" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<rect x="630" y="134" width="6" height="74" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="160.0" text-anchor="start" font-size="15.5" font-weight="700" fill="#1f2328">能写死的就写死</text>
+<text x="652.0" y="182.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">确定的交给程序，拿不准的交给模型，</text>
+<text x="652.0" y="200.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">改数据的交给人</text>
+<rect x="630" y="216" width="330" height="74" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<rect x="630" y="216" width="6" height="74" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="242.0" text-anchor="start" font-size="15.5" font-weight="700" fill="#1f2328">状态由程序记</text>
+<text x="652.0" y="264.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">办到哪一步、回复了谁，</text>
+<text x="652.0" y="282.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">程序本来就知道，别让模型记</text>
+<rect x="630" y="298" width="330" height="74" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<rect x="630" y="298" width="6" height="74" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="324.0" text-anchor="start" font-size="15.5" font-weight="700" fill="#1f2328">规则写在代码里是保证</text>
+<text x="652.0" y="346.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">写在提示词里，</text>
+<text x="652.0" y="364.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">只是这次对了</text>
+<rect x="630" y="380" width="330" height="74" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<rect x="630" y="380" width="6" height="74" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="406.0" text-anchor="start" font-size="15.5" font-weight="700" fill="#1f2328">撞到闸就如实交代</text>
+<text x="652.0" y="428.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">没办成就说没办成，</text>
+<text x="652.0" y="446.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">不能假装办完了</text>
+<rect x="630" y="462" width="330" height="74" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<rect x="630" y="462" width="6" height="74" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="488.0" text-anchor="start" font-size="15.5" font-weight="700" fill="#1f2328">跑一遍全对不算数</text>
+<text x="652.0" y="510.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">每次都不一样，</text>
+<text x="652.0" y="528.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">要看每次都对的比例</text>
+<rect x="630" y="544" width="330" height="150" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="650.0" y="574.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">一句话</text>
+<text x="650.0" y="600.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">模型只管想下一步；</text>
+<text x="650.0" y="622.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">路线能定由程序定，状态由程序记，</text>
+<text x="650.0" y="644.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">改数据的事由人拍板，</text>
+<text x="650.0" y="666.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">靠不靠谱，跑多遍再说。</text>
+</svg>

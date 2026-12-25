@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="804" viewBox="0 0 640 804" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="804" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">从 Token 到 Agent</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">一张学习地图：街角书店的 AI 助手，一站一站长大</text>
+<text x="56" y="108" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">起点</text>
+<line x1="56" y1="120" x2="56" y2="730" stroke="#d0d7de" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+<circle cx="56" cy="180.0" r="19" fill="#3b6fd8"/>
+<text x="56" y="186.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+<rect x="96" y="128" width="516" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="96" y="128" width="5" height="104" rx="2" fill="#3b6fd8"/>
+<text x="120" y="162" text-anchor="start" font-size="22" font-weight="700" fill="#1f2328">大模型的本质</text>
+<text x="266" y="162" text-anchor="start" font-size="15" font-weight="400" fill="#57606a">01–08</text>
+<text x="120" y="192" text-anchor="start" font-size="15" font-weight="400" fill="#1f2328">它的大脑：其实只会“猜下一个 token”</text>
+<text x="120" y="218" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">token · embedding · 梯度下降 · 注意力 · GPT · KV 缓存</text>
+<circle cx="56" cy="302.0" r="19" fill="#7a4fc9"/>
+<text x="56" y="308.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+<rect x="96" y="250" width="516" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="96" y="250" width="5" height="104" rx="2" fill="#7a4fc9"/>
+<text x="120" y="284" text-anchor="start" font-size="22" font-weight="700" fill="#1f2328">从续写到助手</text>
+<text x="266" y="284" text-anchor="start" font-size="15" font-weight="400" fill="#57606a">09–14</text>
+<text x="120" y="314" text-anchor="start" font-size="15" font-weight="400" fill="#1f2328">从只会接话，到会按规矩回答问题</text>
+<text x="120" y="340" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">SFT · RLHF · DPO · GRPO · LoRA · 量化</text>
+<circle cx="56" cy="424.0" r="19" fill="#2a8a3e"/>
+<text x="56" y="430.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+<rect x="96" y="372" width="516" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="96" y="372" width="5" height="104" rx="2" fill="#2a8a3e"/>
+<text x="120" y="406" text-anchor="start" font-size="22" font-weight="700" fill="#1f2328">让模型按要求干活</text>
+<text x="310" y="406" text-anchor="start" font-size="15" font-weight="400" fill="#57606a">15–18</text>
+<text x="120" y="436" text-anchor="start" font-size="15" font-weight="400" fill="#1f2328">按格式交差，照着店里的资料回答</text>
+<text x="120" y="462" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">Prompt · 结构化输出 · RAG</text>
+<circle cx="56" cy="546.0" r="19" fill="#c97a12"/>
+<text x="56" y="552.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+<rect x="96" y="494" width="516" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="96" y="494" width="5" height="104" rx="2" fill="#c97a12"/>
+<text x="120" y="528" text-anchor="start" font-size="22" font-weight="700" fill="#1f2328">让模型用上工具</text>
+<text x="288" y="528" text-anchor="start" font-size="15" font-weight="400" fill="#57606a">19–21</text>
+<text x="120" y="558" text-anchor="start" font-size="15" font-weight="400" fill="#1f2328">能查库存、能预留，接新系统不用重写</text>
+<text x="120" y="584" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">Function calling · 工具设计 · MCP</text>
+<circle cx="56" cy="668.0" r="19" fill="#cf4a42"/>
+<text x="56" y="674.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+<rect x="96" y="616" width="516" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="96" y="616" width="5" height="104" rx="2" fill="#cf4a42"/>
+<text x="120" y="650" text-anchor="start" font-size="22" font-weight="700" fill="#1f2328">Agent 工程</text>
+<text x="256" y="650" text-anchor="start" font-size="15" font-weight="400" fill="#57606a">22–26</text>
+<text x="120" y="680" text-anchor="start" font-size="15" font-weight="400" fill="#1f2328">自己一步步办完一件事，而且办得稳</text>
+<text x="120" y="706" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">Agent 循环 · 工作流 · 记忆 · Harness · 评估</text>
+<text x="56" y="744" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">终点</text>
+<text x="320.0" y="778" text-anchor="middle" font-size="14" font-weight="400" fill="#57606a">起点：一个只会猜字的模型　→　终点：一个能独立办事的书店助手</text>
+</svg>

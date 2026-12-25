@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="532" viewBox="0 0 640 532" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="532" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">不能改过头：给模型拴一根绳子</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">最终得分 = 奖励模型的分 − 偏离 SFT 模型的程度</text>
+<text x="40.0" y="114.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">回答 1：有，推荐《球状闪电》……</text>
+<text x="218.0" y="143.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">奖励模型的分</text>
+<rect x="230" y="130" width="168.0" height="18" rx="3" fill="#3b6fd8" fill-opacity="0.6"/>
+<text x="406.0" y="144.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">2.1</text>
+<text x="218.0" y="173.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">偏离（扣分）</text>
+<rect x="230" y="160" width="32.0" height="18" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="270.0" y="174.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">扣 0.4</text>
+<text x="218.0" y="203.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">最终得分</text>
+<rect x="230" y="190" width="136.0" height="18" rx="3" fill="#2a8a3e" fill-opacity="0.9"/>
+<text x="374.0" y="204.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">1.7</text>
+<line x1="230" y1="124" x2="230" y2="220" stroke="#d0d7de"/>
+<text x="40.0" y="254.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">回答 5：满篇客套话，正事没几句</text>
+<text x="218.0" y="283.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">奖励模型的分</text>
+<rect x="230" y="270" width="240.0" height="18" rx="3" fill="#3b6fd8" fill-opacity="0.6"/>
+<text x="478.0" y="284.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">3.0</text>
+<text x="218.0" y="313.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">偏离（扣分）</text>
+<rect x="230" y="300" width="200.0" height="18" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="438.0" y="314.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">扣 2.5</text>
+<text x="218.0" y="343.0" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">最终得分</text>
+<rect x="230" y="330" width="40.0" height="18" rx="3" fill="#2a8a3e" fill-opacity="0.9"/>
+<text x="278.0" y="344.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">0.5</text>
+<line x1="230" y1="264" x2="230" y2="360" stroke="#d0d7de"/>
+<rect x="40.0" y="390.0" width="560.0" height="120.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="418.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 奖励模型有漏洞（比如偏爱客套话），只追分数，模型会钻空子：奖励作弊</text>
+<text x="56.0" y="444.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 偏离程度：拿同一个回答问原来的 SFT 模型，它写出这个回答的可能性有多大</text>
+<text x="56.0" y="468.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">　SFT 模型几乎不会写满篇客套话，所以回答 5 偏离很大，扣分很多</text>
+<text x="56.0" y="494.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 这个扣分项叫 KL 惩罚，原来的 SFT 模型在这里叫参考模型（数字是示意）</text>
+</svg>

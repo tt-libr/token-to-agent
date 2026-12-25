@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="458" viewBox="0 0 640 458" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="458" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">MCP：AI 应用的 USB 接口</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">3 个 AI 应用，接 4 个系统</text>
+<text x="175.0" y="110.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#cf4a42">各接各的：3 × 4 = 12 份对接代码</text>
+<rect x="40.0" y="140.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="85.0" y="161.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">书店助手</text>
+<rect x="40.0" y="200.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="85.0" y="221.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">Claude Code</text>
+<rect x="40.0" y="260.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="85.0" y="281.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">Cursor</text>
+<rect x="220.0" y="130.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="265.0" y="151.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">库存系统</text>
+<rect x="220.0" y="176.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="265.0" y="197.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">预订系统</text>
+<rect x="220.0" y="222.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="265.0" y="243.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">GitHub</text>
+<rect x="220.0" y="268.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="265.0" y="289.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">数据库</text>
+<line x1="130.0" y1="156.0" x2="220.0" y2="146.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="156.0" x2="220.0" y2="192.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="156.0" x2="220.0" y2="238.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="156.0" x2="220.0" y2="284.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="216.0" x2="220.0" y2="146.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="216.0" x2="220.0" y2="192.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="216.0" x2="220.0" y2="238.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="216.0" x2="220.0" y2="284.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="276.0" x2="220.0" y2="146.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="276.0" x2="220.0" y2="192.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="276.0" x2="220.0" y2="238.0" stroke="#cf4a42" stroke-width="1"/>
+<line x1="130.0" y1="276.0" x2="220.0" y2="284.0" stroke="#cf4a42" stroke-width="1"/>
+<text x="465.0" y="110.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">有了 MCP：3 + 4 = 7 份</text>
+<rect x="330.0" y="140.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="375.0" y="161.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">书店助手</text>
+<rect x="330.0" y="200.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="375.0" y="221.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">Claude Code</text>
+<rect x="330.0" y="260.0" width="90.0" height="32.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="375.0" y="281.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">Cursor</text>
+<rect x="510.0" y="130.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="555.0" y="151.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">库存系统</text>
+<rect x="510.0" y="176.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="555.0" y="197.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">预订系统</text>
+<rect x="510.0" y="222.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="555.0" y="243.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">GitHub</text>
+<rect x="510.0" y="268.0" width="90.0" height="32.0" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.2"/>
+<text x="555.0" y="289.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">数据库</text>
+<line x1="420.0" y1="156.0" x2="443.0" y2="216.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="420.0" y1="216.0" x2="443.0" y2="216.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="420.0" y1="276.0" x2="443.0" y2="216.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="487.0" y1="216.0" x2="510.0" y2="146.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="487.0" y1="216.0" x2="510.0" y2="192.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="487.0" y1="216.0" x2="510.0" y2="238.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<line x1="487.0" y1="216.0" x2="510.0" y2="284.0" stroke="#2a8a3e" stroke-width="1.4"/>
+<rect x="443.0" y="202.0" width="44.0" height="28.0" rx="14" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="465.0" y="221.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2a8a3e">MCP</text>
+<rect x="40.0" y="330.0" width="560.0" height="106.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="358.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 每个系统按 MCP 包装一次，叫一个 MCP Server；每个 AI 应用支持一次 MCP</text>
+<text x="56.0" y="384.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• MCP 本身不是工具，就像 USB 不是鼠标：它是「工具怎么接进来」的规格</text>
+<text x="56.0" y="410.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 5 个应用接 8 个系统：各接各的要 40 份，有了 MCP 只要 13 份</text>
+</svg>

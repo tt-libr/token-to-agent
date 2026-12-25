@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="514" viewBox="0 0 640 514" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="514" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">一次请求的前文，由几块拼起来</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">顺序也有讲究：不常变的放前面，最要紧的别夹在中间</text>
+<text x="210.0" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">发给模型的前文（从上往下读）</text>
+<rect x="60" y="124" width="300" height="50" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="210.0" y="155" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">系统提示词 + 书目</text>
+<line x1="368" y1="149.0" x2="386" y2="149.0" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="392" y="155" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">不常变，放最前面，能用上缓存</text>
+<rect x="60" y="184" width="300" height="50" rx="8" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.5"/>
+<text x="210.0" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">顾客要点：不想要的书、当前预留</text>
+<line x1="368" y1="209.0" x2="386" y2="209.0" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="392" y="215" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">最要紧、类别固定，整份替换</text>
+<rect x="60" y="244" width="300" height="50" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="210.0" y="275" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">较早对话的摘要</text>
+<line x1="368" y1="269.0" x2="386" y2="269.0" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="392" y="275" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">兜住要点以外的内容</text>
+<rect x="60" y="304" width="300" height="50" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="210.0" y="335" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">最近 6 轮对话原文</text>
+<line x1="368" y1="329.0" x2="386" y2="329.0" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="392" y="335" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">原样保留，细节都在</text>
+<rect x="60" y="364" width="300" height="50" rx="8" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="210.0" y="395" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">顾客这一轮的新问题</text>
+<line x1="368" y1="389.0" x2="386" y2="389.0" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="392" y="395" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">放在最后</text>
+<rect x="60" y="438" width="300" height="46" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="210.0" y="467" text-anchor="middle" font-size="14" font-weight="400" fill="#57606a">更早的对话原文：已压成摘要，不再发送</text>
+</svg>

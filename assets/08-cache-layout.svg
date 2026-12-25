@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="494" viewBox="0 0 640 494" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="494" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">KV 缓存里存了什么</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-0.5B 读完顾客的问题后，第 1 层的缓存：形状 [1, 2, 10, 64]</text>
+<text x="137.0" y="108" text-anchor="middle" font-size="11" font-weight="400" fill="#57606a">有没有</text>
+<text x="181.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">像</text>
+<text x="225.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">《</text>
+<text x="269.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">三</text>
+<text x="313.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">体</text>
+<text x="357.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">》</text>
+<text x="401.0" y="108" text-anchor="middle" font-size="11" font-weight="400" fill="#57606a">这样的</text>
+<text x="445.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻</text>
+<text x="489.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">小说</text>
+<text x="533.0" y="108" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">？</text>
+<text x="577.0" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#c97a12">新写的</text>
+<text x="32" y="138" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">K  第 1 份</text>
+<rect x="118" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="162" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="206" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="250" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="294" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="338" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="382" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="426" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="470" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="514" y="120" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="558" y="120" width="38" height="26" rx="5" fill="#ffffff" stroke="#c97a12" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="577.0" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">+1</text>
+<text x="32" y="172" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">K  第 2 份</text>
+<rect x="118" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="162" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="206" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="250" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="294" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="338" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="382" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="426" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="470" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="514" y="154" width="38" height="26" rx="5" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="558" y="154" width="38" height="26" rx="5" fill="#ffffff" stroke="#c97a12" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="577.0" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">+1</text>
+<text x="32" y="216" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">V  第 1 份</text>
+<rect x="118" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="162" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="206" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="250" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="294" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="338" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="382" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="426" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="470" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="514" y="198" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="558" y="198" width="38" height="26" rx="5" fill="#ffffff" stroke="#c97a12" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="577.0" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">+1</text>
+<text x="32" y="250" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">V  第 2 份</text>
+<rect x="118" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="162" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="206" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="250" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="294" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="338" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="382" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="426" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="470" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="514" y="232" width="38" height="26" rx="5" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="558" y="232" width="38" height="26" rx="5" fill="#ffffff" stroke="#c97a12" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="577.0" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">+1</text>
+<text x="32" y="296" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">· 每个格子是 64 个数</text>
+<text x="32" y="320" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">· 每个位置一列：后面的 token 要和前面每个 token 逐个打分</text>
+<text x="32" y="344" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">· 每层存 2 份 K、V：14 个头分成 2 组，每组共用一份（第 06 篇的 GQA）</text>
+<text x="32" y="368" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">· 24 层各存一份：同一个 token 的向量每过一层都会变，K、V 也跟着变</text>
+<text x="32" y="392" text-anchor="start" font-size="13" font-weight="700" fill="#c97a12">· 每写一个新 token，每一层、每一份的末尾都追加一格</text>
+<rect x="32" y="424" width="576" height="44" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="320.0" y="452" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">每个 token：2（K 和 V）× 24 层 × 2 份 × 64 个数 = 6144 个数</text>
+</svg>

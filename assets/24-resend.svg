@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="588" viewBox="0 0 640 588" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="588" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">全部重发 vs 只带最近 5 轮</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">假设每轮对话约 100 个 token：第 n 轮要发出去的前文有多长</text>
+<rect x="200" y="96" width="14" height="14" rx="3" fill="#3b6fd8"/>
+<text x="220" y="108" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">全部重发</text>
+<rect x="340" y="96" width="14" height="14" rx="3" fill="#c97a12"/>
+<text x="360" y="108" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">只带最近 5 轮</text>
+<line x1="80" y1="420.0" x2="610" y2="420.0" stroke="#57606a" stroke-width="1.2"/>
+<text x="70" y="424.0" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">0</text>
+<line x1="80" y1="350.0" x2="610" y2="350.0" stroke="#d0d7de" stroke-width="1"/>
+<text x="70" y="354.0" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">500</text>
+<line x1="80" y1="280.0" x2="610" y2="280.0" stroke="#d0d7de" stroke-width="1"/>
+<text x="70" y="284.0" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">1000</text>
+<line x1="80" y1="210.0" x2="610" y2="210.0" stroke="#d0d7de" stroke-width="1"/>
+<text x="70" y="214.0" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">1500</text>
+<line x1="80" y1="140.0" x2="610" y2="140.0" stroke="#d0d7de" stroke-width="1"/>
+<text x="70" y="144.0" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">2000</text>
+<text x="70" y="124" text-anchor="end" font-size="12" font-weight="400" fill="#57606a">token</text>
+<path d="M82.25,420 V410.0 Q82.25,406.0 86.25,406.0 H88.25 Q92.25,406.0 92.25,410.0 V420 Z" fill="#3b6fd8"/>
+<path d="M94.25,420 V410.0 Q94.25,406.0 98.25,406.0 H100.25 Q104.25,406.0 104.25,410.0 V420 Z" fill="#c97a12"/>
+<text x="93.25" y="440" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">第 1 轮</text>
+<path d="M108.75,420 V396.0 Q108.75,392.0 112.75,392.0 H114.75 Q118.75,392.0 118.75,396.0 V420 Z" fill="#3b6fd8"/>
+<path d="M120.75,420 V396.0 Q120.75,392.0 124.75,392.0 H126.75 Q130.75,392.0 130.75,396.0 V420 Z" fill="#c97a12"/>
+<path d="M135.25,420 V382.0 Q135.25,378.0 139.25,378.0 H141.25 Q145.25,378.0 145.25,382.0 V420 Z" fill="#3b6fd8"/>
+<path d="M147.25,420 V382.0 Q147.25,378.0 151.25,378.0 H153.25 Q157.25,378.0 157.25,382.0 V420 Z" fill="#c97a12"/>
+<path d="M161.75,420 V368.0 Q161.75,364.0 165.75,364.0 H167.75 Q171.75,364.0 171.75,368.0 V420 Z" fill="#3b6fd8"/>
+<path d="M173.75,420 V368.0 Q173.75,364.0 177.75,364.0 H179.75 Q183.75,364.0 183.75,368.0 V420 Z" fill="#c97a12"/>
+<path d="M188.25,420 V354.0 Q188.25,350.0 192.25,350.0 H194.25 Q198.25,350.0 198.25,354.0 V420 Z" fill="#3b6fd8"/>
+<path d="M200.25,420 V354.0 Q200.25,350.0 204.25,350.0 H206.25 Q210.25,350.0 210.25,354.0 V420 Z" fill="#c97a12"/>
+<text x="199.25" y="440" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">第 5 轮</text>
+<path d="M214.75,420 V340.0 Q214.75,336.0 218.75,336.0 H220.75 Q224.75,336.0 224.75,340.0 V420 Z" fill="#3b6fd8"/>
+<path d="M226.75,420 V354.0 Q226.75,350.0 230.75,350.0 H232.75 Q236.75,350.0 236.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M241.25,420 V326.0 Q241.25,322.0 245.25,322.0 H247.25 Q251.25,322.0 251.25,326.0 V420 Z" fill="#3b6fd8"/>
+<path d="M253.25,420 V354.0 Q253.25,350.0 257.25,350.0 H259.25 Q263.25,350.0 263.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M267.75,420 V312.0 Q267.75,308.0 271.75,308.0 H273.75 Q277.75,308.0 277.75,312.0 V420 Z" fill="#3b6fd8"/>
+<path d="M279.75,420 V354.0 Q279.75,350.0 283.75,350.0 H285.75 Q289.75,350.0 289.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M294.25,420 V298.0 Q294.25,294.0 298.25,294.0 H300.25 Q304.25,294.0 304.25,298.0 V420 Z" fill="#3b6fd8"/>
+<path d="M306.25,420 V354.0 Q306.25,350.0 310.25,350.0 H312.25 Q316.25,350.0 316.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M320.75,420 V284.0 Q320.75,280.0 324.75,280.0 H326.75 Q330.75,280.0 330.75,284.0 V420 Z" fill="#3b6fd8"/>
+<path d="M332.75,420 V354.0 Q332.75,350.0 336.75,350.0 H338.75 Q342.75,350.0 342.75,354.0 V420 Z" fill="#c97a12"/>
+<text x="331.75" y="440" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">第 10 轮</text>
+<path d="M347.25,420 V270.0 Q347.25,266.0 351.25,266.0 H353.25 Q357.25,266.0 357.25,270.0 V420 Z" fill="#3b6fd8"/>
+<path d="M359.25,420 V354.0 Q359.25,350.0 363.25,350.0 H365.25 Q369.25,350.0 369.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M373.75,420 V256.0 Q373.75,252.0 377.75,252.0 H379.75 Q383.75,252.0 383.75,256.0 V420 Z" fill="#3b6fd8"/>
+<path d="M385.75,420 V354.0 Q385.75,350.0 389.75,350.0 H391.75 Q395.75,350.0 395.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M400.25,420 V242.0 Q400.25,238.0 404.25,238.0 H406.25 Q410.25,238.0 410.25,242.0 V420 Z" fill="#3b6fd8"/>
+<path d="M412.25,420 V354.0 Q412.25,350.0 416.25,350.0 H418.25 Q422.25,350.0 422.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M426.75,420 V228.0 Q426.75,224.0 430.75,224.0 H432.75 Q436.75,224.0 436.75,228.0 V420 Z" fill="#3b6fd8"/>
+<path d="M438.75,420 V354.0 Q438.75,350.0 442.75,350.0 H444.75 Q448.75,350.0 448.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M453.25,420 V214.0 Q453.25,210.0 457.25,210.0 H459.25 Q463.25,210.0 463.25,214.0 V420 Z" fill="#3b6fd8"/>
+<path d="M465.25,420 V354.0 Q465.25,350.0 469.25,350.0 H471.25 Q475.25,350.0 475.25,354.0 V420 Z" fill="#c97a12"/>
+<text x="464.25" y="440" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">第 15 轮</text>
+<path d="M479.75,420 V200.0 Q479.75,196.0 483.75,196.0 H485.75 Q489.75,196.0 489.75,200.0 V420 Z" fill="#3b6fd8"/>
+<path d="M491.75,420 V354.0 Q491.75,350.0 495.75,350.0 H497.75 Q501.75,350.0 501.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M506.25,420 V186.0 Q506.25,182.0 510.25,182.0 H512.25 Q516.25,182.0 516.25,186.0 V420 Z" fill="#3b6fd8"/>
+<path d="M518.25,420 V354.0 Q518.25,350.0 522.25,350.0 H524.25 Q528.25,350.0 528.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M532.75,420 V172.0 Q532.75,168.0 536.75,168.0 H538.75 Q542.75,168.0 542.75,172.0 V420 Z" fill="#3b6fd8"/>
+<path d="M544.75,420 V354.0 Q544.75,350.0 548.75,350.0 H550.75 Q554.75,350.0 554.75,354.0 V420 Z" fill="#c97a12"/>
+<path d="M559.25,420 V158.0 Q559.25,154.0 563.25,154.0 H565.25 Q569.25,154.0 569.25,158.0 V420 Z" fill="#3b6fd8"/>
+<path d="M571.25,420 V354.0 Q571.25,350.0 575.25,350.0 H577.25 Q581.25,350.0 581.25,354.0 V420 Z" fill="#c97a12"/>
+<path d="M585.75,420 V144.0 Q585.75,140.0 589.75,140.0 H591.75 Q595.75,140.0 595.75,144.0 V420 Z" fill="#3b6fd8"/>
+<path d="M597.75,420 V354.0 Q597.75,350.0 601.75,350.0 H603.75 Q607.75,350.0 607.75,354.0 V420 Z" fill="#c97a12"/>
+<text x="596.75" y="440" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">第 20 轮</text>
+<text x="604" y="132.0" text-anchor="end" font-size="12" font-weight="700" fill="#1f2328">2000</text>
+<text x="612" y="342.0" text-anchor="end" font-size="12" font-weight="700" fill="#1f2328">500</text>
+<rect x="60" y="472" width="250" height="62" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="185" y="498" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">20 轮合计：21000 个 token</text>
+<text x="185" y="520" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">越聊越贵，迟早超过上限</text>
+<rect x="330" y="472" width="250" height="62" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="455" y="498" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">20 轮合计：9000 个 token</text>
+<text x="455" y="520" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">每轮封顶 500，但早先的话丢了</text>
+<text x="320.0" y="564" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">聊天记录本身只有 2000 个 token，前面的内容每一轮都要重新付一次钱</text>
+</svg>

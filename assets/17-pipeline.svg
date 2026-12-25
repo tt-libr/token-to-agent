@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="524" viewBox="0 0 640 524" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="524" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">RAG 的完整链路：先建资料柜，再按需查找</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">「查」靠 embedding 模型，「答」靠大模型，是两个模型</text>
+<rect x="40" y="96" width="560" height="134" rx="12" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="56.0" y="124.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">阶段一：建资料柜（提前做；资料更新时再做）</text>
+<rect x="56" y="138" width="118" height="74" rx="10" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="115.0" y="168.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">① 读资料</text>
+<text x="115.0" y="194.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">书目、店铺规定</text>
+<line x1="176" y1="175" x2="190" y2="175" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="192" y="138" width="118" height="74" rx="10" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="251.0" y="168.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">② 切块</text>
+<text x="251.0" y="194.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">一块讲一件事</text>
+<line x1="312" y1="175" x2="326" y2="175" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="328" y="138" width="118" height="74" rx="10" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="387.0" y="168.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">③ 变坐标</text>
+<text x="387.0" y="194.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">embedding 模型</text>
+<line x1="448" y1="175" x2="462" y2="175" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="464" y="138" width="118" height="74" rx="10" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="523.0" y="168.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">④ 存起来</text>
+<text x="523.0" y="194.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">原文 + 向量</text>
+<rect x="40" y="246" width="560" height="134" rx="12" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="56.0" y="274.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">阶段二：回答问题（每次提问都做）</text>
+<rect x="56" y="288" width="118" height="74" rx="10" fill="#ffffff" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="115.0" y="318.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">⑤ 问题变坐标</text>
+<text x="115.0" y="344.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">用同一个模型</text>
+<line x1="176" y1="325" x2="190" y2="325" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="192" y="288" width="118" height="74" rx="10" fill="#ffffff" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="251.0" y="318.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">⑥ 找最近的</text>
+<text x="251.0" y="344.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">取前几块，过门槛</text>
+<line x1="312" y1="325" x2="326" y2="325" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="328" y="288" width="118" height="74" rx="10" fill="#ffffff" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="387.0" y="318.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">⑦ 拼 prompt</text>
+<text x="387.0" y="344.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">资料在前，问题在后</text>
+<line x1="448" y1="325" x2="462" y2="325" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="464" y="288" width="118" height="74" rx="10" fill="#ffffff" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="523.0" y="318.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2328">⑧ 大模型回答</text>
+<text x="523.0" y="344.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">照着资料答</text>
+<rect x="40" y="396" width="560" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="58.0" y="426.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• embedding：把一段话变成「意思地图」上的坐标，意思越近，坐标越近</text>
+<text x="58.0" y="454.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 大模型只看到挑出来的那几块，资料再多也不会全塞进去</text>
+<text x="58.0" y="482.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 查错了，大模型再聪明也答不对；换了 embedding 模型，资料柜要重建</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="442" viewBox="0 0 640 442" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="442" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">长期记忆：存在外面，下次取回</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">模型本身什么都没变；存、改、取，全是程序在做</text>
+<rect x="40" y="110" width="260" height="128" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="170" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#3b6fd8">这次对话结束</text>
+<text x="170" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">让模型按固定格式整理</text>
+<text x="170" y="196" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">值得记的：读过的书、喜欢的类型</text>
+<text x="170" y="220" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">不记：身份证号、库存、价格</text>
+<line x1="302" y1="174" x2="336" y2="174" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="340" y="110" width="260" height="128" rx="10" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.5"/>
+<text x="470" y="142" text-anchor="middle" font-size="16" font-weight="700" fill="#7a4fc9">顾客档案（按顾客分开存）</text>
+<text x="470" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">读过的书：三体、球状闪电、白夜行</text>
+<text x="470" y="196" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">（只追加）</text>
+<text x="470" y="220" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">喜欢的类型：推理（12-05 更新）</text>
+<line x1="470" y1="240" x2="470" y2="280" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="340" y="284" width="260" height="128" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="470" y="316" text-anchor="middle" font-size="17" font-weight="700" fill="#2a8a3e">下次对话开始</text>
+<text x="470" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">档案短：每次都放进前文开头</text>
+<text x="470" y="370" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">记录多：按这次的问题</text>
+<text x="470" y="394" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">检索最相关的几条（就是 RAG）</text>
+<line x1="338" y1="348" x2="302" y2="348" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="284" width="260" height="128" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="170" y="316" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">模型</text>
+<text x="170" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">看着前文里的档案回答</text>
+<text x="170" y="370" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">比如不再推荐读过的书</text>
+<text x="170" y="394" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">参数一个都没变</text>
+</svg>

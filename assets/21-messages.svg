@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="624" viewBox="0 0 640 624" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="624" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">Client 和 Server 之间：一行一条 JSON 消息</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">2026-07-28 版协议（本地 Server，走标准输入、标准输出）</text>
+<rect x="60.0" y="96.0" width="120.0" height="34.0" rx="17" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="120.0" y="118.0" text-anchor="middle" font-size="14" font-weight="700" fill="#3b6fd8">Client</text>
+<rect x="460.0" y="96.0" width="120.0" height="34.0" rx="17" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="520.0" y="118.0" text-anchor="middle" font-size="14" font-weight="700" fill="#c97a12">Server</text>
+<line x1="120.0" y1="130.0" x2="120.0" y2="486.0" stroke="#d0d7de" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="520.0" y1="130.0" x2="520.0" y2="486.0" stroke="#d0d7de" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="40.0" y="164.0" text-anchor="start" font-size="12" font-weight="700" fill="#8b949e">可选</text>
+<line x1="120.0" y1="176.0" x2="518.0" y2="176.0" stroke="#3b6fd8" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="320.0" y="168.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">server/discover：你是谁？支持哪个版本？</text>
+<line x1="520.0" y1="218.0" x2="122.0" y2="218.0" stroke="#c97a12" stroke-width="1.8" marker-end="url(#aa)"/>
+<text x="320.0" y="210.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">bookstore；支持 2026-07-28；我有 tools</text>
+<text x="40.0" y="248.0" text-anchor="start" font-size="12" font-weight="700" fill="#8b949e">问工具</text>
+<line x1="120.0" y1="260.0" x2="518.0" y2="260.0" stroke="#3b6fd8" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="320.0" y="252.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">tools/list：你有哪些工具？</text>
+<line x1="520.0" y1="302.0" x2="122.0" y2="302.0" stroke="#c97a12" stroke-width="1.8" marker-end="url(#aa)"/>
+<text x="320.0" y="294.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">get_stock、get_reservation：名字 + 描述 + inputSchema</text>
+<text x="40.0" y="332.0" text-anchor="start" font-size="12" font-weight="700" fill="#8b949e">调工具</text>
+<line x1="120.0" y1="344.0" x2="518.0" y2="344.0" stroke="#3b6fd8" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="320.0" y="336.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">tools/call：get_stock，title = 三体</text>
+<line x1="520.0" y1="386.0" x2="122.0" y2="386.0" stroke="#c97a12" stroke-width="1.8" marker-end="url(#aa)"/>
+<text x="320.0" y="378.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">content：23 元，库存 1 本；isError: false</text>
+<line x1="120.0" y1="428.0" x2="518.0" y2="428.0" stroke="#3b6fd8" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="320.0" y="420.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">tools/call：get_reservation，reservation_id = Y0099</text>
+<line x1="520.0" y1="470.0" x2="122.0" y2="470.0" stroke="#c97a12" stroke-width="1.8" marker-end="url(#aa)"/>
+<text x="320.0" y="462.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#cf4a42">content：预订号 Y0099 不存在，请向顾客确认；isError: true</text>
+<rect x="40.0" y="498.0" width="560.0" height="104.0" rx="10" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.4"/>
+<text x="56.0" y="526.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#7a4fc9">无状态：Server 不记得前面的消息</text>
+<text x="56.0" y="552.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">每条请求都在 _meta 里自己带上协议版本、Client 的能力，不用先握手</text>
+<text x="56.0" y="578.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">2025-11-25 及更早的版本要先握手（initialize），新老都支持的 Host 会退回老做法</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="830" viewBox="0 0 640 830" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="830" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">同一个模型，接力处理 8 条留言</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">DeepSeek；每个会话最多 8 次工具调用；共 4 个会话</text>
+<text x="40.0" y="108.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">A 裸跑</text>
+<text x="40.0" y="146.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 1</text>
+<rect x="102.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="128.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">列留言</text>
+<rect x="158.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="184.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查101</text>
+<rect x="214.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="240.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查104</text>
+<rect x="270.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="296.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查103</text>
+<rect x="326.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="352.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查102</text>
+<rect x="382.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="408.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查105</text>
+<rect x="438.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="464.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换101</text>
+<rect x="494.0" y="126.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="520.0" y="147.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换103</text>
+<text x="600.0" y="147.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="186.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 2</text>
+<rect x="102.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="128.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">列留言</text>
+<rect x="158.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="184.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查101</text>
+<rect x="214.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="240.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查104</text>
+<rect x="270.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="296.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查103</text>
+<rect x="326.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="352.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查102</text>
+<rect x="382.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="408.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查105</text>
+<rect x="438.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="464.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换105</text>
+<rect x="494.0" y="166.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="520.0" y="187.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M1</text>
+<text x="600.0" y="187.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="226.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 3</text>
+<rect x="102.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="128.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">列留言</text>
+<rect x="158.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="184.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查101</text>
+<rect x="214.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="240.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查104</text>
+<rect x="270.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="296.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查103</text>
+<rect x="326.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="352.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查102</text>
+<rect x="382.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="408.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查105</text>
+<rect x="438.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1.3"/>
+<text x="464.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M1</text>
+<rect x="494.0" y="206.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="520.0" y="227.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M2</text>
+<text x="600.0" y="227.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="266.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 4</text>
+<rect x="102.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="128.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">列留言</text>
+<rect x="158.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="184.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查101</text>
+<rect x="214.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="240.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查104</text>
+<rect x="270.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="296.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查103</text>
+<rect x="326.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="352.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查102</text>
+<rect x="382.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="408.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查105</text>
+<rect x="438.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1.3"/>
+<text x="464.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M1</text>
+<rect x="494.0" y="246.0" width="52.0" height="32.0" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1.3"/>
+<text x="520.0" y="267.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M2</text>
+<text x="600.0" y="267.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="302.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">B 有 harness</text>
+<text x="40.0" y="340.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 1</text>
+<rect x="102.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="128.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查101</text>
+<rect x="158.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="184.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换101</text>
+<rect x="214.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="240.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M1</text>
+<rect x="270.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="296.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M2</text>
+<rect x="326.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="352.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查104</text>
+<rect x="382.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="408.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M3</text>
+<rect x="438.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="464.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查103</text>
+<rect x="494.0" y="320.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="520.0" y="341.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换103</text>
+<text x="600.0" y="341.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="380.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 2</text>
+<rect x="102.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="128.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">查103</text>
+<rect x="158.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="184.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M4</text>
+<rect x="214.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="240.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查102</text>
+<rect x="270.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="296.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M5</text>
+<rect x="326.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="352.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M6</text>
+<rect x="382.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="408.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">查105</text>
+<rect x="438.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="464.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">换105</text>
+<rect x="494.0" y="360.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="520.0" y="381.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M7</text>
+<text x="600.0" y="381.0" text-anchor="end" font-size="15" font-weight="400" fill="#57606a">✂</text>
+<text x="40.0" y="420.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 3</text>
+<rect x="102.0" y="400.0" width="52.0" height="32.0" rx="7" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="128.0" y="421.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">回M8</text>
+<text x="600.0" y="421.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#2a8a3e">✓ 完毕</text>
+<text x="40.0" y="460.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">会话 4</text>
+<rect x="102.0" y="440.0" width="444.0" height="32.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="324.0" y="461.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">开工报告：没有未处理的留言，不启动</text>
+<text x="600.0" y="461.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a"></text>
+<rect x="102.0" y="480.0" width="16.0" height="16.0" rx="4" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="124.0" y="493.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">干活</text>
+<rect x="218.0" y="480.0" width="16.0" height="16.0" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="240.0" y="493.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">重新摸情况</text>
+<rect x="334.0" y="480.0" width="16.0" height="16.0" rx="4" fill="#fdecea" stroke="#cf4a42" stroke-width="1.3"/>
+<text x="356.0" y="493.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">重复回复</text>
+<text x="600.0" y="493.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">✂ = 工具次数用完，强制结束</text>
+<text x="380.0" y="520.0" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">A 裸跑</text>
+<text x="520.0" y="520.0" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">B 有 harness</text>
+<rect x="40.0" y="530.0" width="560.0" height="34.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="56.0" y="552.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">回复了的留言</text>
+<text x="380.0" y="552.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#cf4a42">2 / 8</text>
+<text x="520.0" y="552.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">8 / 8</text>
+<rect x="40.0" y="570.0" width="560.0" height="34.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="56.0" y="592.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">重复回复</text>
+<text x="380.0" y="592.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#cf4a42">3</text>
+<text x="520.0" y="592.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">0</text>
+<rect x="40.0" y="610.0" width="560.0" height="34.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="56.0" y="632.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">重复登记换书</text>
+<text x="380.0" y="632.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">0（系统记着「已登记」）</text>
+<text x="520.0" y="632.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">0</text>
+<rect x="40.0" y="650.0" width="560.0" height="34.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="56.0" y="672.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">总 token</text>
+<text x="380.0" y="672.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">16857</text>
+<text x="520.0" y="672.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">28670</text>
+<rect x="40.0" y="690.0" width="560.0" height="34.0" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="56.0" y="712.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">每回复一条</text>
+<text x="380.0" y="712.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">约 8400</text>
+<text x="520.0" y="712.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">约 3600</text>
+<rect x="40.0" y="736.0" width="560.0" height="72.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="764.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• A 每个会话 8 次里 6 次在重新摸情况；会话 3 和 4 一模一样，卡死了</text>
+<text x="56.0" y="790.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 外部系统记了的（已登记换书）模型能查到；没记的（已回复）只能靠 harness 记</text>
+</svg>

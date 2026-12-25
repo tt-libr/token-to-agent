@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="566" viewBox="0 0 640 566" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="566" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">真实模型练一次 DPO：A 先涨后跌</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-0.5B-Instruct，同一条数据反复练 8 步</text>
+<line x1="92" y1="380.0" x2="560" y2="380.0" stroke="#eef1f4"/>
+<text x="84.0" y="384.0" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻¹⁴</text>
+<line x1="92" y1="351.1" x2="560" y2="351.1" stroke="#eef1f4"/>
+<text x="84.0" y="355.1" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻¹²</text>
+<line x1="92" y1="322.2" x2="560" y2="322.2" stroke="#eef1f4"/>
+<text x="84.0" y="326.2" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻¹⁰</text>
+<line x1="92" y1="293.3" x2="560" y2="293.3" stroke="#eef1f4"/>
+<text x="84.0" y="297.3" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻⁸</text>
+<line x1="92" y1="264.4" x2="560" y2="264.4" stroke="#eef1f4"/>
+<text x="84.0" y="268.4" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻⁶</text>
+<line x1="92" y1="235.6" x2="560" y2="235.6" stroke="#eef1f4"/>
+<text x="84.0" y="239.6" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻⁴</text>
+<line x1="92" y1="206.7" x2="560" y2="206.7" stroke="#eef1f4"/>
+<text x="84.0" y="210.7" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁻²</text>
+<line x1="92" y1="177.8" x2="560" y2="177.8" stroke="#eef1f4"/>
+<text x="84.0" y="181.8" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">1 倍</text>
+<line x1="92" y1="148.9" x2="560" y2="148.9" stroke="#eef1f4"/>
+<text x="84.0" y="152.9" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10²</text>
+<line x1="92" y1="120.0" x2="560" y2="120.0" stroke="#eef1f4"/>
+<text x="84.0" y="124.0" text-anchor="end" font-size="11.5" font-weight="400" fill="#8b949e">10⁴</text>
+<line x1="92" y1="177.8" x2="560" y2="177.8" stroke="#57606a" stroke-dasharray="4 3"/>
+<text x="92.0" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0</text>
+<text x="150.5" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">1</text>
+<text x="209.0" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">2</text>
+<text x="267.5" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">3</text>
+<text x="326.0" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">4</text>
+<text x="384.5" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">5</text>
+<text x="443.0" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">6</text>
+<text x="501.5" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">7</text>
+<text x="560.0" y="400.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">8</text>
+<text x="326.0" y="422.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">训练步数</text>
+<text x="84.0" y="104.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">和训练前比的倍数（对数刻度）</text>
+<polyline points="92.0,177.8 150.5,143.6 209.0,134.5 267.5,136.6 326.0,141.9 384.5,149.0 443.0,158.4 501.5,170.7 560.0,187.6" fill="none" stroke="#2a8a3e" stroke-width="2.5"/>
+<circle cx="92.0" cy="177.8" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.5" cy="143.6" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="209.0" cy="134.5" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="267.5" cy="136.6" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="326.0" cy="141.9" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="384.5" cy="149.0" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.0" cy="158.4" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="501.5" cy="170.7" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="560.0" cy="187.6" r="4" fill="#2a8a3e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="570.0" y="191.6" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e">A 选中的</text>
+<polyline points="92.0,177.8 150.5,181.3 209.0,192.5 267.5,208.1 326.0,225.7 384.5,246.0 443.0,271.5 501.5,306.7 560.0,359.0" fill="none" stroke="#cf4a42" stroke-width="2.5"/>
+<circle cx="92.0" cy="177.8" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.5" cy="181.3" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="209.0" cy="192.5" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="267.5" cy="208.1" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="326.0" cy="225.7" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="384.5" cy="246.0" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.0" cy="271.5" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="501.5" cy="306.7" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="560.0" cy="359.0" r="4" fill="#cf4a42" stroke="#ffffff" stroke-width="1.5"/>
+<text x="570.0" y="363.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#cf4a42">B 没选的</text>
+<text x="209.0" y="122.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">第 2 步 987 倍</text>
+<text x="556.0" y="209.6" text-anchor="end" font-size="12" font-weight="700" fill="#2a8a3e">0.208 倍</text>
+<text x="548.0" y="381.0" text-anchor="end" font-size="12" font-weight="700" fill="#cf4a42">2.83e-13 倍</text>
+<rect x="40.0" y="444.0" width="560.0" height="100.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="472.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">损失一路下降：0.693 → 0.334 → 0.193 → 0.063</text>
+<text x="56.0" y="498.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">可 A 从第 3 步起往回掉，第 8 步只剩训练前的 0.2 倍；B 跌得更狠，所以分差照样拉开</text>
+<text x="56.0" y="522.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">DPO 只看分差，不管 A 自己是升是降</text>
+</svg>

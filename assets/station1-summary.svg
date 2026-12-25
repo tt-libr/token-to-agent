@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1042" viewBox="0 0 1000 1042" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<rect width="1000" height="1042" rx="16" fill="#ffffff"/>
+<text x="500.0" y="50.0" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">第 1 站：大模型的本质，一张图看懂</text>
+<text x="500.0" y="82.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">左边：模型写出一个 token 的完整流程　右边：它是怎么练出来的、学到了什么</text>
+<text x="40.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">写出一个 token（推理阶段）</text>
+<rect x="40" y="134" width="560" height="40" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="160.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">输入：有没有像《三体》这样的科幻小说？</text>
+<line x1="320" y1="174" x2="320" y2="190" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="192" width="560" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.8"/>
+<rect x="40" y="192" width="6" height="84" rx="3" fill="#57606a"/>
+<text x="60.0" y="220.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① 分词：文字 → token → 编号</text>
+<rect x="556" y="201" width="32" height="22" rx="11" fill="#57606a"/>
+<text x="572.0" y="217.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">02</text>
+<text x="60.0" y="246.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">[有没有] [像] [《] [三] [体] … → 10 个 token，编号 104710、65101 …</text>
+<text x="60.0" y="269.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">BPE：编字典时反复合并最常见的一对；字节级 BPE，什么字都能切</text>
+<line x1="320" y1="276" x2="320" y2="292" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="294" width="560" height="84" rx="10" fill="#e6f4f2" stroke="#0f8f80" stroke-width="1.8"/>
+<rect x="40" y="294" width="6" height="84" rx="3" fill="#0f8f80"/>
+<text x="60.0" y="322.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 查 embedding 表：编号 → 向量</text>
+<rect x="529" y="303" width="59" height="22" rx="11" fill="#0f8f80"/>
+<text x="558.5" y="319.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">03 06</text>
+<text x="60.0" y="348.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">每个编号取出一行，896 个数；意思越近，向量越近（余弦相似度）</text>
+<text x="60.0" y="371.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">位置：GPT-2 加位置表（绝对位置编码）；RoPE 在注意力里按位置转 Q、K</text>
+<line x1="320" y1="378" x2="320" y2="394" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="56" y="412" width="560" height="232" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="48" y="404" width="560" height="232" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="396" width="560" height="232" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="2"/>
+<rect x="40" y="396" width="6" height="232" rx="3" fill="#3b6fd8"/>
+<text x="60.0" y="424.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">③ Transformer 块 × 24 层</text>
+<rect x="502" y="405" width="86" height="22" rx="11" fill="#3b6fd8"/>
+<text x="545.0" y="421.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">05 06 07</text>
+<rect x="60" y="438" width="520" height="100" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="76.0" y="462.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">多头注意力：开会，每个 token 回头看前面的 token</text>
+<text x="76.0" y="485.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">Q 和每个 K 做点积打分 → softmax 换成百分比 → 加权求和 V</text>
+<text x="76.0" y="506.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">因果遮罩：只看自己和前面；多头：每层 14 个头各找各的</text>
+<text x="76.0" y="527.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">同一层所有位置可以并行：依赖的是上一层备齐的结果</text>
+<rect x="60" y="548" width="520" height="50" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="76.0" y="572.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">前馈网络：回工位，每个 token 自己消化</text>
+<text x="76.0" y="591.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">展开 → 激活函数 → 收回（896 → 4864 → 896），知识大量存在这里</text>
+<text x="60.0" y="618.0" text-anchor="start" font-size="13" font-weight="400" fill="#3b6fd8">每一步外面都包着「归一化 + 残差」：几十层才叠得起来、训练得动</text>
+<line x1="320" y1="644" x2="320" y2="660" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="662" width="560" height="84" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="40" y="662" width="6" height="84" rx="3" fill="#2a8a3e"/>
+<text x="60.0" y="690.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">④ 输出层：向量 → 可能性表</text>
+<rect x="556" y="671" width="32" height="22" rx="11" fill="#2a8a3e"/>
+<text x="572.0" y="687.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">07</text>
+<text x="60.0" y="716.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">最后一个位置的向量 × 输出表（就是 embedding 表）→ logits → softmax</text>
+<text x="60.0" y="739.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">打分范围是整个词表，没在上下文里出现过的词也能选</text>
+<line x1="320" y1="746" x2="320" y2="762" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="764" width="560" height="84" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="40" y="764" width="6" height="84" rx="3" fill="#c97a12"/>
+<text x="60.0" y="792.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">⑤ 挑一个 token，接到后面，再来一轮</text>
+<rect x="556" y="773" width="32" height="22" rx="11" fill="#c97a12"/>
+<text x="572.0" y="789.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">01</text>
+<text x="60.0" y="818.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">贪心解码或按可能性采样；这种往下写的方式叫自回归</text>
+<text x="60.0" y="841.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">挑中〔结束〕或写满 max_tokens 就停</text>
+<path d="M40,806 H18 V154 H38" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<rect x="40" y="868" width="560" height="108" rx="10" fill="#f1ecfa" stroke="#7048c8" stroke-width="1.8"/>
+<rect x="40" y="868" width="6" height="108" rx="3" fill="#7048c8"/>
+<text x="60.0" y="896.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">⑥ 加速：KV 缓存</text>
+<rect x="556" y="877" width="32" height="22" rx="11" fill="#7048c8"/>
+<text x="572.0" y="893.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">08</text>
+<text x="60.0" y="922.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">前面的 token 不会被后面改，每层、每个位置的 K、V 存起来复用</text>
+<text x="60.0" y="945.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">Prefill：读输入，同一层所有位置并行；Decode：一个一个往下写</text>
+<text x="60.0" y="968.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">代价是显存：Llama 2 7B 读 3.2 万个 token，缓存要 16 GB</text>
+<text x="630.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#cf4a42">它是怎么练出来的（训练阶段）</text>
+<rect x="630" y="134" width="330" height="312" rx="10" fill="#fdeceb" stroke="#cf4a42" stroke-width="1.8"/>
+<rect x="630" y="134" width="6" height="312" rx="3" fill="#cf4a42"/>
+<text x="650.0" y="162.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">训练的一步</text>
+<rect x="916" y="143" width="32" height="22" rx="11" fill="#cf4a42"/>
+<text x="932.0" y="159.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">04</text>
+<rect x="650" y="180" width="290" height="44" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664.0" y="199.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">① 前向传播</text>
+<text x="664.0" y="217.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">做题：就是左边那套流程</text>
+<rect x="650" y="232" width="290" height="44" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664.0" y="251.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">② 损失</text>
+<text x="664.0" y="269.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">判卷：交叉熵 −ln(正确答案的可能性)</text>
+<rect x="650" y="284" width="290" height="44" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664.0" y="303.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">③ 反向传播</text>
+<text x="664.0" y="321.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">追责：链式法则，只算梯度</text>
+<rect x="650" y="336" width="290" height="44" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664.0" y="355.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">④ 优化器</text>
+<text x="664.0" y="373.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">修改：新值 = 旧值 − 学习率 × 梯度</text>
+<path d="M940,358 H952 V202 H942" fill="none" stroke="#cf4a42" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="650.0" y="410.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">答案就是原文的下一个 token：自监督学习</text>
+<text x="650.0" y="432.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">在海量文字上反复做，所有参数一起被调</text>
+<rect x="630" y="466" width="330" height="150" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="650.0" y="494.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">学到了什么</text>
+<rect x="889" y="475" width="59" height="22" rx="11" fill="#57606a"/>
+<text x="918.5" y="491.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">04 07</text>
+<text x="650.0" y="522.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">规律：搭配语法、词义、事实、常识</text>
+<text x="650.0" y="545.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">分散在全部参数里，不是数据库</text>
+<text x="650.0" y="568.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">泛化：没见过的问题也能答</text>
+<text x="650.0" y="591.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">过拟合：只把见过的背下来</text>
+<rect x="630" y="636" width="330" height="194" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="650.0" y="664.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">模型里的三类东西</text>
+<text x="650.0" y="694.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">参数</text>
+<text x="730.0" y="694.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">embedding 表、注意力、前馈网络</text>
+<text x="730.0" y="712.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">的参数表……训练时改，推理时固定</text>
+<text x="650.0" y="740.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">临时向量</text>
+<text x="730.0" y="740.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">每次输入现算，算完就扔，</text>
+<text x="730.0" y="758.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">不会写回任何一张表</text>
+<text x="650.0" y="786.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">KV 缓存</text>
+<text x="730.0" y="786.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">一次回答里，把算好的 K、V</text>
+<text x="730.0" y="804.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">存起来给后面的 token 复用</text>
+<rect x="630" y="850" width="330" height="126" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="795.0" y="884.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">预测下一个 token 的能力</text>
+<text x="795.0" y="916.0" text-anchor="middle" font-size="22" font-weight="700" fill="#2a8a3e">= 结构 + 训练</text>
+<text x="795.0" y="946.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">结构：Transformer 决定怎么算</text>
+<text x="795.0" y="968.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">训练：把参数从随机数拧到合适的值</text>
+<text x="500.0" y="1016.0" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">01 预测下一个 token · 02 分词 · 03 Embedding · 04 怎么学 · 05 注意力 · 06 位置与多头 · 07 拼成 GPT · 08 KV 缓存</text>
+</svg>

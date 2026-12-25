@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="602" viewBox="0 0 640 602" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<rect width="640" height="602" rx="16" fill="#ffffff"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">反向传播：从损失往回，一路相乘</text>
+<text x="320" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">两个参数的小例子：x = 2，w1 = 3，w2 = 4，正确答案 30</text>
+<rect x="20.0" y="202.0" width="100" height="56" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="70" y="226" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">x</text>
+<text x="70" y="248" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">2</text>
+<rect x="190.0" y="202.0" width="100" height="56" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="240" y="226" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">h</text>
+<text x="240" y="248" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">6</text>
+<rect x="360.0" y="202.0" width="100" height="56" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="410" y="226" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">输出</text>
+<text x="410" y="248" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">24</text>
+<rect x="520.0" y="202.0" width="100" height="56" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="570" y="226" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">损失</text>
+<text x="570" y="248" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">36</text>
+<text x="240" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#c97a12">前向时存下来，反向要用</text>
+<circle cx="155" cy="140" r="26" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="2"/>
+<text x="155" y="136" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">w1</text>
+<text x="155" y="156" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">3</text>
+<line x1="155" y1="166" x2="155" y2="222" stroke="#3b6fd8" stroke-width="1.5" marker-end="url(#ab)"/>
+<circle cx="325" cy="140" r="26" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="2"/>
+<text x="325" y="136" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">w2</text>
+<text x="325" y="156" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">4</text>
+<line x1="325" y1="166" x2="325" y2="222" stroke="#3b6fd8" stroke-width="1.5" marker-end="url(#ab)"/>
+<line x1="120.0" y1="230" x2="188.0" y2="230" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="290.0" y1="230" x2="358.0" y2="230" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="460.0" y1="230" x2="518.0" y2="230" stroke="#3b6fd8" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="34" y="104" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">① 往前算（蓝）</text>
+<text x="34" y="310" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">② 往回算（橙）：每到一处，乘上这一段的影响</text>
+<rect x="512" y="338" width="116" height="50" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="570" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">损失</text>
+<text x="570" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#c97a12">从这里出发</text>
+<rect x="352" y="338" width="116" height="50" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="410" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">输出的梯度</text>
+<text x="410" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#c97a12">−12</text>
+<text x="410" y="406" text-anchor="middle" font-size="12" font-weight="400" fill="#c97a12">= 2 × (24 − 30)</text>
+<rect x="182" y="338" width="116" height="50" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="240" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">h 的梯度</text>
+<text x="240" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#c97a12">−48</text>
+<text x="240" y="406" text-anchor="middle" font-size="12" font-weight="400" fill="#c97a12">= −12 × w2(4)</text>
+<line x1="510" y1="363" x2="472" y2="363" stroke="#c97a12" stroke-width="2.5" marker-end="url(#aa)"/>
+<line x1="350" y1="363" x2="302" y2="363" stroke="#c97a12" stroke-width="2.5" marker-end="url(#aa)"/>
+<rect x="40" y="436" width="560" height="96" rx="10" fill="#fff6e5" stroke="#c97a12"/>
+<text x="60" y="464" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">路过谁，就顺手算出谁的梯度：</text>
+<text x="60" y="492" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">w2 的梯度 = 输出的梯度(−12) × <tspan fill="#c97a12" font-weight="700">h(6)</tspan> = <tspan font-weight="700">−72</tspan></text>
+<text x="60" y="518" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">w1 的梯度 = h 的梯度(−48) × x(2) = <tspan font-weight="700">−96</tspan></text>
+<text x="320" y="556" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">两个梯度都是负数：输出偏小了，w1、w2 都该往大调</text>
+<text x="320" y="578" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">w2 的梯度要用到 h = 6，这就是前向传播必须把中间结果存下来的原因</text>
+</svg>

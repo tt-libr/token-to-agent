@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="606" viewBox="0 0 640 606" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="606" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">ReAct：先写想法，再动手</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Reasoning + Acting；Observation 由程序填，不由模型写</text>
+<rect x="40.0" y="96.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="116.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Thought:</text>
+<text x="170.0" y="116.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">预订状态要先查一下</text>
+<text x="540.0" y="116.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="132.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="152.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Action:</text>
+<text x="170.0" y="152.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">get_reservation(Y0016)</text>
+<text x="540.0" y="152.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="168.0" width="480.0" height="30.0" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="52.0" y="188.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e" font-family="Menlo, Consolas, monospace">Observation:</text>
+<text x="170.0" y="188.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">在路上，到店日期以快递为准</text>
+<text x="540.0" y="188.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e">程序填</text>
+<rect x="40.0" y="204.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="224.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Thought:</text>
+<text x="170.0" y="224.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">要查快递，看这周能不能到</text>
+<text x="540.0" y="224.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="240.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="260.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Action:</text>
+<text x="170.0" y="260.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">get_shipment(Y0016)</text>
+<text x="540.0" y="260.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="276.0" width="480.0" height="30.0" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="52.0" y="296.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e" font-family="Menlo, Consolas, monospace">Observation:</text>
+<text x="170.0" y="296.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">出版社缺货，预计 12 月 31 日补货后发出</text>
+<text x="540.0" y="296.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e">程序填</text>
+<rect x="40.0" y="312.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="332.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Thought:</text>
+<text x="170.0" y="332.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">这周肯定到不了，顾客说直接留《三体》</text>
+<text x="540.0" y="332.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="348.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="368.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="Menlo, Consolas, monospace">Action:</text>
+<text x="170.0" y="368.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">hold_book(三体)</text>
+<text x="540.0" y="368.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="384.0" width="480.0" height="30.0" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="52.0" y="404.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e" font-family="Menlo, Consolas, monospace">Observation:</text>
+<text x="170.0" y="404.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">已为顾客留好一本《三体》，保留到明天打烊</text>
+<text x="540.0" y="404.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#2a8a3e">程序填</text>
+<rect x="40.0" y="420.0" width="480.0" height="30.0" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52.0" y="440.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#3b6fd8" font-family="Menlo, Consolas, monospace">Final Answer:</text>
+<text x="170.0" y="440.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">这周到不了，已帮您留了一本《三体》</text>
+<text x="540.0" y="440.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#8b949e">模型写</text>
+<rect x="40.0" y="464.0" width="560.0" height="120.0" rx="10" fill="#fdecea" stroke="#cf4a42" stroke-width="1.4"/>
+<text x="56.0" y="492.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#cf4a42">不设停止词：它把三步的 Observation 全「写」了出来</text>
+<text x="56.0" y="518.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Observation: 已为顾客预留《三体》一本，保留至 2026-12-30。</text>
+<text x="56.0" y="542.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">程序一个工具都没执行：书没留，回答却说「已经直接帮您留了一本」</text>
+<text x="56.0" y="566.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">所以模型一写出「Observation:」，程序就叫停，去执行工具、填真实结果</text>
+</svg>

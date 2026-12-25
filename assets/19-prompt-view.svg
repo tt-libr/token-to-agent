@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="622" viewBox="0 0 640 622" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="622" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">API 里整整齐齐，到了模型那里全是文字</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">以 Qwen2.5 为例：对话模板把工具清单、申请单、结果都拼成一段前文</text>
+<rect x="40.0" y="100.0" width="150.0" height="30.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="115.0" y="120.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6fd8" font-family="Menlo, Consolas, monospace">tools 参数</text>
+<line x1="196" y1="115" x2="222" y2="115" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="230.0" y="100.0" width="370.0" height="124.0" rx="8" fill="#1f2328" stroke="#1f2328" stroke-width="1"/>
+<text x="244.0" y="122.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;|im_start|&gt;system</text>
+<text x="244.0" y="140.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">你是「街角书店」的线上店员。</text>
+<text x="244.0" y="158.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace"># Tools</text>
+<text x="244.0" y="176.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;tools&gt;</text>
+<text x="244.0" y="194.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">{"name": "get_stock", ...}</text>
+<text x="244.0" y="212.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;/tools&gt;</text>
+<text x="230.0" y="244.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">拼进系统提示词：你有这些工具，要用就按格式写</text>
+<rect x="40.0" y="264.0" width="150.0" height="30.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="115.0" y="284.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6fd8" font-family="Menlo, Consolas, monospace">tool_calls 字段</text>
+<line x1="196" y1="279" x2="222" y2="279" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="230.0" y="264.0" width="370.0" height="88.0" rx="8" fill="#1f2328" stroke="#1f2328" stroke-width="1"/>
+<text x="244.0" y="286.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;tool_call&gt;</text>
+<text x="244.0" y="304.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">{"name": "get_stock",</text>
+<text x="244.0" y="322.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace"> "arguments": {"title": "三体"}}</text>
+<text x="244.0" y="340.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;/tool_call&gt;</text>
+<text x="230.0" y="372.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">模型写出的一段文字，服务器把它拆出来，包装成 tool_calls</text>
+<rect x="40.0" y="392.0" width="150.0" height="30.0" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.3"/>
+<text x="115.0" y="412.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6fd8" font-family="Menlo, Consolas, monospace">role: "tool"</text>
+<line x1="196" y1="407" x2="222" y2="407" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="230.0" y="392.0" width="370.0" height="88.0" rx="8" fill="#1f2328" stroke="#1f2328" stroke-width="1"/>
+<text x="244.0" y="414.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;|im_start|&gt;user</text>
+<text x="244.0" y="432.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;tool_response&gt;</text>
+<text x="244.0" y="450.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">{"书名": "三体", "价格": "23 元", "库存": "1 本"}</text>
+<text x="244.0" y="468.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#e6edf3" font-family="Menlo, Consolas, monospace">&lt;/tool_response&gt;</text>
+<text x="230.0" y="500.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">执行结果以 user 身份、包在标签里拼进下一轮前文</text>
+<rect x="40.0" y="520.0" width="560.0" height="80.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="550.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 模型会按这个格式写，是因为 SFT 时学过大量带工具的对话</text>
+<text x="56.0" y="576.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 各家模型的标签不一样，API 把它们统一包装成 tool_calls，换模型不用改代码</text>
+</svg>

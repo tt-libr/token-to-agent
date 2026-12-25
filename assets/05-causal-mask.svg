@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="754" viewBox="0 0 640 754" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="af" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker></defs>
+<rect width="640" height="754" rx="16" fill="#ffffff"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">只能看自己和前面的 token</text>
+<text x="320" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-0.5B 第 15 层第 14 个头，每一行是一个 token 在做注意力</text>
+<text x="350" y="110" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">被看的 token</text>
+<text x="143.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">有没有</text>
+<text x="189.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">像</text>
+<text x="235.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">《</text>
+<text x="281.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">三</text>
+<text x="327.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">体</text>
+<text x="373.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">》</text>
+<text x="419.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">这样的</text>
+<text x="465.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">科幻</text>
+<text x="511.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">小说</text>
+<text x="557.0" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">？</text>
+<text x="110" y="178.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">有没有</text>
+<rect x="120" y="150" width="46" height="46" fill="#3b6fd8" fill-opacity="0.92" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="177.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">100%</text>
+<rect x="166" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="212" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="258" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="304" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="350" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="396" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="150" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="224.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">像</text>
+<rect x="120" y="196" width="46" height="46" fill="#3b6fd8" fill-opacity="0.89" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="223.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">97%</text>
+<rect x="166" y="196" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="223.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="212" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="258" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="304" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="350" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="396" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="196" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="270.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">《</text>
+<rect x="120" y="242" width="46" height="46" fill="#3b6fd8" fill-opacity="0.89" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="269.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">96%</text>
+<rect x="166" y="242" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="269.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="212" y="242" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="269.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="258" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="304" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="350" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="396" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="242" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="316.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">三</text>
+<rect x="120" y="288" width="46" height="46" fill="#3b6fd8" fill-opacity="0.77" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="315.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">83%</text>
+<rect x="166" y="288" width="46" height="46" fill="#3b6fd8" fill-opacity="0.08" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="315.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">2%</text>
+<rect x="212" y="288" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="315.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="258" y="288" width="46" height="46" fill="#3b6fd8" fill-opacity="0.16" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="315.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">12%</text>
+<rect x="304" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="350" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="396" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="288" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="362.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">体</text>
+<rect x="120" y="334" width="46" height="46" fill="#3b6fd8" fill-opacity="0.46" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="361.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">46%</text>
+<rect x="166" y="334" width="46" height="46" fill="#3b6fd8" fill-opacity="0.06" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="361.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">0%</text>
+<rect x="212" y="334" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="361.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="258" y="334" width="46" height="46" fill="#3b6fd8" fill-opacity="0.10" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="361.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">5%</text>
+<rect x="304" y="334" width="46" height="46" fill="#3b6fd8" fill-opacity="0.46" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="361.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">47%</text>
+<rect x="350" y="334" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="396" y="334" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="334" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="334" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="334" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="408.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">》</text>
+<rect x="120" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.33" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">31%</text>
+<rect x="166" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="212" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="258" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.10" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">5%</text>
+<rect x="304" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.38" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">37%</text>
+<rect x="350" y="380" width="46" height="46" fill="#3b6fd8" fill-opacity="0.26" stroke="#ffffff" stroke-width="2"/>
+<text x="373.0" y="407.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">23%</text>
+<rect x="396" y="380" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="442" y="380" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="380" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="380" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="454.0" text-anchor="end" font-size="13" font-weight="700" fill="#c97a12">这样的</text>
+<rect x="120" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.21" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">18%</text>
+<rect x="166" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="212" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.08" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">2%</text>
+<rect x="258" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.10" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">5%</text>
+<rect x="304" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.55" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="453.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">57%</text>
+<rect x="350" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.21" stroke="#ffffff" stroke-width="2"/>
+<text x="373.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">17%</text>
+<rect x="396" y="426" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="419.0" y="453.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="442" y="426" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="488" y="426" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="426" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="500.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">科幻</text>
+<rect x="120" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.19" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">15%</text>
+<rect x="166" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.06" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">0%</text>
+<rect x="212" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="258" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.08" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">2%</text>
+<rect x="304" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.51" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="499.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">52%</text>
+<rect x="350" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.10" stroke="#ffffff" stroke-width="2"/>
+<text x="373.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">5%</text>
+<rect x="396" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.06" stroke="#ffffff" stroke-width="2"/>
+<text x="419.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">0%</text>
+<rect x="442" y="472" width="46" height="46" fill="#3b6fd8" fill-opacity="0.28" stroke="#ffffff" stroke-width="2"/>
+<text x="465.0" y="499.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">25%</text>
+<rect x="488" y="472" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<rect x="534" y="472" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="546.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">小说</text>
+<rect x="120" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.28" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">26%</text>
+<rect x="166" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="212" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.08" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">2%</text>
+<rect x="258" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="304" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.22" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">19%</text>
+<rect x="350" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.15" stroke="#ffffff" stroke-width="2"/>
+<text x="373.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">11%</text>
+<rect x="396" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.07" stroke="#ffffff" stroke-width="2"/>
+<text x="419.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">1%</text>
+<rect x="442" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.22" stroke="#ffffff" stroke-width="2"/>
+<text x="465.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">19%</text>
+<rect x="488" y="518" width="46" height="46" fill="#3b6fd8" fill-opacity="0.22" stroke="#ffffff" stroke-width="2"/>
+<text x="511.0" y="545.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">19%</text>
+<rect x="534" y="518" width="46" height="46" fill="#eceff2" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="592.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">？</text>
+<rect x="120" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.48" stroke="#ffffff" stroke-width="2"/>
+<text x="143.0" y="591.0" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">49%</text>
+<rect x="166" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="189.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="212" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="235.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="258" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">4%</text>
+<rect x="304" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.12" stroke="#ffffff" stroke-width="2"/>
+<text x="327.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">7%</text>
+<rect x="350" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.17" stroke="#ffffff" stroke-width="2"/>
+<text x="373.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">13%</text>
+<rect x="396" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="419.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">3%</text>
+<rect x="442" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.10" stroke="#ffffff" stroke-width="2"/>
+<text x="465.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">5%</text>
+<rect x="488" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.13" stroke="#ffffff" stroke-width="2"/>
+<text x="511.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">8%</text>
+<rect x="534" y="564" width="46" height="46" fill="#3b6fd8" fill-opacity="0.09" stroke="#ffffff" stroke-width="2"/>
+<text x="557.0" y="591.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2328">4%</text>
+<rect x="118" y="424" width="326" height="50" rx="4" fill="none" stroke="#c97a12" stroke-width="2.5"/>
+<text x="451.2" y="214.39999999999998" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">灰色：排在后面的 token，看不到</text>
+<rect x="40" y="638" width="560" height="92" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56" y="668" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">• 橙框那一行：「这样的」主要在看「体」（57%）</text>
+<text x="56" y="694" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">• 右上角全是灰的：每个 token 都只能看自己和前面的 token</text>
+<text x="56" y="718" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">• 第一个 token「有没有」前面什么都没有，只能 100% 看自己</text>
+</svg>

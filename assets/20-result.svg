@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="652" viewBox="0 0 640 652" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="652" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">三套写法，同一套 21 道测试题</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">只列出至少一套写法没办对的 10 道，其余 11 道三套都对</text>
+<text x="375.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">A</text>
+<text x="375.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">照搬后端</text>
+<text x="465.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">A2</text>
+<text x="465.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">只改参数</text>
+<text x="555.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">B</text>
+<text x="555.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">按原则写</text>
+<text x="40.0" y="164.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《三体》还有货吗？</text>
+<rect x="338" y="144" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="144" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="144" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="200.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《沙丘》多少钱？</text>
+<rect x="338" y="180" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="200.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="180" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="200.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="180" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="200.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="236.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《小王子》还剩几本？</text>
+<rect x="338" y="216" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="236.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="216" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="236.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="216" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="236.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="272.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《解忧杂货店》现在什么状态，有货吗？</text>
+<rect x="338" y="252" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="272.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="252" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="272.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="252" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="272.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="308.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">帮我留一本《球状闪电》，明天去拿。</text>
+<rect x="338" y="288" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="308.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="288" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="308.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="288" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="308.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="344.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《活着》先别卖，给我留着。</text>
+<rect x="338" y="324" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="344.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="324" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="344.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="324" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="344.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="380.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">帮我预留一本《时间简史》。</text>
+<rect x="338" y="360" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="380.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="360" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="380.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="360" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="380.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="416.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《流浪地球》没货了，能帮我订一本吗？</text>
+<rect x="338" y="396" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="416.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="396" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="416.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="396" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="416.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="452.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">帮我订一本《流浪地球》，到了通知我。</text>
+<rect x="338" y="432" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="452.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="432" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="465.0" y="452.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="518" y="432" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="452.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="488.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">《流浪地球》帮我预订一本。</text>
+<rect x="338" y="468" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="375.0" y="488.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="428" y="468" width="74" height="28" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="465.0" y="488.0" text-anchor="middle" font-size="15" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="518" y="468" width="74" height="28" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="555.0" y="488.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a8a3e">✓</text>
+<line x1="40" y1="506" x2="600" y2="506" stroke="#d0d7de"/>
+<text x="40.0" y="536.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">办对</text>
+<text x="375.0" y="536.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">11/21</text>
+<text x="465.0" y="536.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">20/21</text>
+<text x="555.0" y="536.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">21/21</text>
+<rect x="40.0" y="554.0" width="560.0" height="76.0" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="584.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">• A 错的 10 道是同一个原因：参数要书的编号，顾客只说书名</text>
+<text x="56.0" y="608.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">• A2 剩下的 1 道：把「预订」当成了 reserve（预留）</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="606" viewBox="0 0 640 606" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="606" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">把 RAG 调准：检索前、检索时、检索后</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">每一招对付一类找不准的问题</text>
+<rect x="40" y="96" width="560" height="144" rx="12" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="40" y="96" width="6" height="144" rx="3" fill="#3b6fd8"/>
+<text x="60.0" y="126.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">检索前</text>
+<rect x="140" y="136" width="444" height="38" rx="9" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="156.0" y="161.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">分块</text>
+<text x="236.0" y="161.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">一块讲清一件事；书目写成完整的句子</text>
+<rect x="140" y="182" width="444" height="38" rx="9" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.2"/>
+<text x="156.0" y="207.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">查询改写</text>
+<text x="236.0" y="207.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">补全多轮、换成资料的说法、拆子问题</text>
+<line x1="320" y1="244" x2="320" y2="260" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="264" width="560" height="98" rx="12" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="40" y="264" width="6" height="98" rx="3" fill="#2a8a3e"/>
+<text x="60.0" y="294.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">检索时</text>
+<rect x="140" y="304" width="444" height="38" rx="9" fill="#ffffff" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="156.0" y="329.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">混合检索</text>
+<text x="236.0" y="329.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">按意思找 + 按字面找，用 RRF 按名次合并</text>
+<line x1="320" y1="366" x2="320" y2="382" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="386" width="560" height="98" rx="12" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<rect x="40" y="386" width="6" height="98" rx="3" fill="#c97a12"/>
+<text x="60.0" y="416.0" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">检索后</text>
+<rect x="140" y="426" width="444" height="38" rx="9" fill="#ffffff" stroke="#c97a12" stroke-width="1.2"/>
+<text x="156.0" y="451.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">重排</text>
+<text x="236.0" y="451.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">先海选几块，再把问题和每块放在一起细读</text>
+<line x1="320" y1="488" x2="320" y2="504" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="508" width="560" height="74" rx="12" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.5"/>
+<text x="60.0" y="538.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a4fc9">全程：评估</text>
+<text x="60.0" y="564.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">固定一套测试题；先评「查」（召回率、第一名命中率），再评「答」；一次只改一处</text>
+</svg>

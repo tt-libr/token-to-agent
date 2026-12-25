@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="592" viewBox="0 0 640 592" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="592" rx="16" fill="#ffffff"/>
+<defs><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">同一个模型，两种工位</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">模型一个参数都没变，变的是它外面那一整套东西</text>
+<rect x="140.0" y="96.0" width="220.0" height="36.0" rx="10" fill="#fdecea" stroke="#cf4a42" stroke-width="1.5"/>
+<text x="250.0" y="120.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#cf4a42">只有一个聊天窗口</text>
+<rect x="370.0" y="96.0" width="220.0" height="36.0" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="480.0" y="120.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2a8a3e">准备好的工位（harness）</text>
+<rect x="40.0" y="142.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="174.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">规矩</text>
+<text x="250.0" y="174.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">没人说，全靠猜</text>
+<text x="480.0" y="165.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">一页工作须知</text>
+<text x="480.0" y="184.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">规则文件</text>
+<rect x="40.0" y="200.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="232.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">进度</text>
+<text x="250.0" y="232.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">不知道上次干到哪</text>
+<text x="480.0" y="223.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">做完了哪些、卡在哪</text>
+<text x="480.0" y="242.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">状态文件</text>
+<rect x="40.0" y="258.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="290.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">工具</text>
+<text x="250.0" y="290.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">只能动嘴说</text>
+<text x="480.0" y="281.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">能自己查、自己登记</text>
+<text x="480.0" y="300.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">工具 / MCP</text>
+<rect x="40.0" y="316.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="348.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">开工</text>
+<text x="250.0" y="348.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">先花半天摸情况</text>
+<text x="480.0" y="339.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">开工前程序报一遍现状</text>
+<text x="480.0" y="358.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">初始化脚本、开工报告</text>
+<rect x="40.0" y="374.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="406.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">检查</text>
+<text x="250.0" y="406.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">干完自己说「好了」</text>
+<text x="480.0" y="397.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">测过、程序核对过才算完</text>
+<text x="480.0" y="416.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">清单 + 测试 + 程序把关</text>
+<rect x="40.0" y="432.0" width="560.0" height="52.0" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="58.0" y="464.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#1f2328">等人</text>
+<text x="250.0" y="464.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">要么直接改，要么一直等</text>
+<text x="480.0" y="455.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">存好进度先停下，回了接着办</text>
+<text x="480.0" y="474.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e">进度存档</text>
+<rect x="40.0" y="498.0" width="560.0" height="72.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="56.0" y="526.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• Agent = 模型 + Harness：模型是马，harness 是挽具、缰绳和车</text>
+<text x="56.0" y="552.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 框架是发动机；harness 是为一类活装好的整车</text>
+</svg>

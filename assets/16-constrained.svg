@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="670" viewBox="0 0 640 670" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="670" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">约束解码：抽签之前，先把走不通的 token 划掉</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">格式：{"意图": 四选一, "书名": "……", "数量": 整数}</text>
+<text x="40.0" y="112.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① 推理程序手里有一张路线图（状态机）</text>
+<rect x="40" y="169" width="52" height="34" rx="17" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="66.0" y="191.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">起点</text>
+<line x1="92" y1="186" x2="118" y2="186" stroke="#57606a" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="120" y="169" width="118" height="34" rx="17" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="179.0" y="191.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">写 {"意图": "</text>
+<line x1="238" y1="186" x2="262" y2="186" stroke="#57606a" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="264" y="169" width="70" height="34" rx="17" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="299.0" y="191.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">选意图</text>
+<line x1="334" y1="186" x2="372" y2="135" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="380.0" y="140.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e">找 → 书</text>
+<line x1="446" y1="135" x2="484" y2="186" stroke="#2a8a3e" stroke-width="1.8"/>
+<line x1="334" y1="186" x2="372" y2="169" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="380.0" y="174.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e">预 → 订</text>
+<line x1="446" y1="169" x2="484" y2="186" stroke="#2a8a3e" stroke-width="1.8"/>
+<line x1="334" y1="186" x2="372" y2="203" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="380.0" y="208.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e">投 → 诉</text>
+<line x1="446" y1="203" x2="484" y2="186" stroke="#2a8a3e" stroke-width="1.8"/>
+<line x1="334" y1="186" x2="372" y2="237" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="380.0" y="242.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e">其 → 他</text>
+<line x1="446" y1="237" x2="484" y2="186" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="486" y="169" width="114" height="34" rx="17" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="543.0" y="191.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">写书名、数量…</text>
+<text x="40.0" y="272.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">每一站只有几条路；一个 token 可能有好几个字，要逐个放上去走，走得通才允许</text>
+<text x="40.0" y="312.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 留言「你们几点关门？」写到「选意图」这一站：真实可能性表</text>
+<text x="96.0" y="348.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">其他</text>
+<rect x="110" y="334" width="216.9" height="20" rx="3" fill="#2a8a3e" fill-opacity="0.75"/>
+<text x="334.9" y="349.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">94.3%</text>
+<text x="410.0" y="349.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#2a8a3e">保留 → 99%</text>
+<text x="600.0" y="349.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">能走完「其他」</text>
+<text x="96.0" y="380.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328" text-decoration="line-through">询问</text>
+<rect x="110" y="366" width="6.7" height="20" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="124.7" y="381.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">2.9%</text>
+<text x="410.0" y="381.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#cf4a42">划掉</text>
+<text x="600.0" y="381.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">没有以「询」开头的路</text>
+<text x="96.0" y="412.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328" text-decoration="line-through">咨询</text>
+<rect x="110" y="398" width="3.0" height="20" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="121.0" y="413.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">1.3%</text>
+<text x="410.0" y="413.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#cf4a42">划掉</text>
+<text x="600.0" y="413.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">没有以「咨」开头的路</text>
+<text x="96.0" y="444.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">投诉</text>
+<rect x="110" y="430" width="3.0" height="20" rx="3" fill="#2a8a3e" fill-opacity="0.75"/>
+<text x="121.0" y="445.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">0.6%</text>
+<text x="410.0" y="445.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#2a8a3e">保留 → 1%</text>
+<text x="600.0" y="445.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">能走完「投诉」</text>
+<text x="96.0" y="476.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328" text-decoration="line-through">查询</text>
+<rect x="110" y="462" width="3.0" height="20" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="121.0" y="477.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">0.4%</text>
+<text x="410.0" y="477.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#cf4a42">划掉</text>
+<text x="600.0" y="477.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">没有以「查」开头的路</text>
+<text x="96.0" y="508.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328" text-decoration="line-through">问</text>
+<rect x="110" y="494" width="3.0" height="20" rx="3" fill="#cf4a42" fill-opacity="0.6"/>
+<text x="121.0" y="509.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">0.1%</text>
+<text x="410.0" y="509.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#cf4a42">划掉</text>
+<text x="600.0" y="509.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#57606a">没有以「问」开头的路</text>
+<rect x="40" y="534" width="560" height="112" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="60.0" y="566.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 做法：不允许的 token，分数改成负无穷，换算出来可能性正好是 0</text>
+<text x="60.0" y="596.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 发生在模型外面的推理程序里：模型一个参数没动，也不知道被限制了</text>
+<text x="60.0" y="626.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 真正的工具会提前算好「每一站允许哪些 token」，生成时直接查表</text>
+</svg>

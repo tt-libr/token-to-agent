@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="608" viewBox="0 0 640 608" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="608" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">按字面找，再按名次合并</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">问：你们卖二手书吗？（32 块资料）</text>
+<text x="40.0" y="116.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">BM25 的三条规则</text>
+<text x="56.0" y="146.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">① 问题里的词，块里出现得越多，分越高</text>
+<text x="56.0" y="178.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">② 越少见的词越值钱</text>
+<text x="76.0" y="202.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">「二手」整个资料柜只有一块有，对上了很说明问题</text>
+<text x="56.0" y="234.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">③ 长块打点折扣</text>
+<text x="76.0" y="258.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">不能因为长、包含的词多就占便宜</text>
+<text x="40.0" y="296.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">两份名单只看名次：第 n 名得 1/(60+n) 分，加起来再排</text>
+<text x="56.0" y="328.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#8b949e">块</text>
+<text x="330.0" y="328.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">embedding</text>
+<text x="430.0" y="328.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">BM25</text>
+<text x="530.0" y="328.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">合并得分</text>
+<rect x="40" y="342" width="560" height="38" rx="8" fill="#e8f5ec"/>
+<text x="56.0" y="367.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">二手书区</text>
+<text x="330.0" y="367.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">第 5</text>
+<text x="430.0" y="367.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">第 1</text>
+<text x="530.0" y="367.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a8a3e">1/65 + 1/61 ≈ 0.0318</text>
+<rect x="40" y="388" width="560" height="38" rx="8" fill="#f6f8fa"/>
+<text x="56.0" y="413.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">留书</text>
+<text x="330.0" y="413.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">第 1</text>
+<text x="430.0" y="413.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">—</text>
+<text x="530.0" y="413.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">1/61 ≈ 0.0164</text>
+<rect x="40" y="434" width="560" height="38" rx="8" fill="#f6f8fa"/>
+<text x="56.0" y="459.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">礼品包装</text>
+<text x="330.0" y="459.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">第 2</text>
+<text x="430.0" y="459.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1f2328">—</text>
+<text x="530.0" y="459.0" text-anchor="middle" font-size="13.5" font-weight="400" fill="#1f2328">1/62 ≈ 0.0161</text>
+<text x="44.0" y="486.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e">（— 表示一个词都没对上，不进 BM25 的名单）</text>
+<rect x="40" y="506" width="560" height="78" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="58.0" y="537.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">• embedding 认得「帮忙包一下」就是「礼品包装」，BM25 认得「二手」就是「二手」</text>
+<text x="58.0" y="563.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">• 两边分数不是一个尺子，所以只看名次；两边都靠前的块排到最前面</text>
+</svg>

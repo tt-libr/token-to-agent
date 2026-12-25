@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="454" viewBox="0 0 640 454" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="454" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">三种方法，各省掉了什么</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">训练时要同时开着的模型</text>
+<text x="203.0" y="108.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6fd8">训练中的模型</text>
+<text x="315.0" y="108.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#57606a">参考模型</text>
+<text x="427.0" y="108.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c97a12">奖励模型</text>
+<text x="539.0" y="108.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4fc9">价值模型</text>
+<text x="40.0" y="150.0" text-anchor="start" font-size="18" font-weight="700" fill="#1f2328">PPO</text>
+<text x="40.0" y="172.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">开 4 个</text>
+<text x="82.0" y="150.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e">10 篇</text>
+<rect x="150.0" y="130.0" width="106.0" height="50.0" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.6"/>
+<text x="203.0" y="160.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3b6fd8">改参数</text>
+<rect x="262.0" y="130.0" width="106.0" height="50.0" rx="10" fill="#f2f4f6" stroke="#57606a" stroke-width="1.6"/>
+<text x="315.0" y="160.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">不改</text>
+<rect x="374.0" y="130.0" width="106.0" height="50.0" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.6"/>
+<text x="427.0" y="160.0" text-anchor="middle" font-size="13" font-weight="700" fill="#c97a12">不改</text>
+<rect x="486.0" y="130.0" width="106.0" height="50.0" rx="10" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.6"/>
+<text x="539.0" y="160.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4fc9">改参数</text>
+<text x="40.0" y="222.0" text-anchor="start" font-size="18" font-weight="700" fill="#1f2328">DPO</text>
+<text x="40.0" y="244.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">开 2 个</text>
+<text x="82.0" y="222.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e">11 篇</text>
+<rect x="150.0" y="202.0" width="106.0" height="50.0" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.6"/>
+<text x="203.0" y="232.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3b6fd8">改参数</text>
+<rect x="262.0" y="202.0" width="106.0" height="50.0" rx="10" fill="#f2f4f6" stroke="#57606a" stroke-width="1.6"/>
+<text x="315.0" y="232.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">不改</text>
+<rect x="374.0" y="202.0" width="106.0" height="50.0" rx="10" fill="#ffffff" stroke="#c4cad1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="427.0" y="224.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">省掉</text>
+<text x="427.0" y="242.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2a8a3e">倍数当分数</text>
+<rect x="486.0" y="202.0" width="106.0" height="50.0" rx="10" fill="#ffffff" stroke="#c4cad1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="539.0" y="224.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">省掉</text>
+<text x="539.0" y="242.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2a8a3e">不需要</text>
+<text x="40.0" y="294.0" text-anchor="start" font-size="18" font-weight="700" fill="#1f2328">GRPO</text>
+<text x="40.0" y="316.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">开 2～3 个</text>
+<text x="94.0" y="294.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e">本篇</text>
+<rect x="150.0" y="274.0" width="106.0" height="50.0" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.6"/>
+<text x="203.0" y="304.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3b6fd8">改参数</text>
+<rect x="262.0" y="274.0" width="106.0" height="50.0" rx="10" fill="#f2f4f6" stroke="#57606a" stroke-width="1.6"/>
+<text x="315.0" y="304.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">不改</text>
+<rect x="374.0" y="274.0" width="106.0" height="50.0" rx="10" fill="#fffaf0" stroke="#c97a12" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="427.0" y="296.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">看情况</text>
+<text x="427.0" y="314.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c97a12">可换成程序</text>
+<rect x="486.0" y="274.0" width="106.0" height="50.0" rx="10" fill="#ffffff" stroke="#c4cad1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="539.0" y="296.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">省掉</text>
+<text x="539.0" y="314.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2a8a3e">组内平均分</text>
+<rect x="40.0" y="352.0" width="560.0" height="80.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="382.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• DPO：直接拿「A 比 B 好」的数据训练，训练时不用自己写回答</text>
+<text x="56.0" y="410.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• GRPO：同一道题写一组回答，和这组的平均分比；能核对答案的题用程序判分</text>
+</svg>

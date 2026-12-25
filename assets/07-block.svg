@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="684" viewBox="0 0 640 684" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="684" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">放大其中一层</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">每一步算出的都是「改动」，加回原稿，再交给下一步</text>
+<rect x="130.0" y="100" width="300" height="44" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="280" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">上一层交来的原稿（9 × 896）</text>
+<line x1="280" y1="146" x2="280" y2="170" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="130.0" y="174" width="300" height="34" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="280" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">归一化：把数字调回合适的范围</text>
+<line x1="280" y1="210" x2="280" y2="230" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="130.0" y="234" width="300" height="60" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="280" y="260" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">注意力</text>
+<text x="280" y="282" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">开会：每个 token 回头看前面的 token</text>
+<line x1="280" y1="296" x2="280" y2="316" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<circle cx="280" cy="334" r="14" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="280" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">+</text>
+<line x1="280" y1="348" x2="280" y2="372" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="130.0" y="376" width="300" height="34" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<text x="280" y="399" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">归一化</text>
+<line x1="280" y1="412" x2="280" y2="432" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="130.0" y="436" width="300" height="96" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="280" y="462" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">前馈网络</text>
+<text x="280" y="484" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">回工位：每个 token 自己消化，不看别人</text>
+<text x="280" y="512" text-anchor="middle" font-size="13" font-weight="700" fill="#c97a12">896 个数 → 展开成 4864 个 → 收回 896 个</text>
+<line x1="280" y1="534" x2="280" y2="554" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<circle cx="280" cy="572" r="14" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="280" y="578" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">+</text>
+<line x1="280" y1="586" x2="280" y2="610" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="130.0" y="614" width="300" height="44" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="280" y="642" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">交给下一层（还是 9 × 896）</text>
+<path d="M430.0,122 H500.0 V334 H298" fill="none" stroke="#2a8a3e" stroke-width="2.2" marker-end="url(#an)"/>
+<path d="M294,334 H500.0 V572 H298" fill="none" stroke="#2a8a3e" stroke-width="2.2" marker-end="url(#an)"/>
+<text x="512.0" y="228.0" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e">原稿</text>
+<text x="512.0" y="246.0" text-anchor="start" font-size="12" font-weight="400" fill="#2a8a3e">直接送过来</text>
+<text x="512.0" y="453.0" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e">加过一次</text>
+<text x="512.0" y="471.0" text-anchor="start" font-size="12" font-weight="400" fill="#2a8a3e">的原稿</text>
+<text x="254" y="339" text-anchor="end" font-size="12" font-weight="700" fill="#2a8a3e">加回</text>
+<text x="254" y="577" text-anchor="end" font-size="12" font-weight="700" fill="#2a8a3e">加回</text>
+</svg>

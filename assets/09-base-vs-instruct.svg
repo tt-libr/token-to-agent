@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="736" viewBox="0 0 640 736" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="736" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">同一个问题，两个模型怎么答</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-1.5B：基座模型直接接着问题写，指令模型套上对话模板</text>
+<text x="175.0" y="108.0" text-anchor="middle" font-size="14" font-weight="700" fill="#57606a" >基座模型 Qwen2.5-1.5B</text>
+<text x="465.0" y="108.0" text-anchor="middle" font-size="14" font-weight="700" fill="#2a8a3e" >指令模型 Qwen2.5-1.5B-Instruct</text>
+<text x="40.0" y="142.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" >问：有没有像《三体》这样的科幻小说？</text>
+<rect x="40" y="152" width="270" height="150" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="54.0" y="176.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《三体》是刘慈欣所著的一部科幻</text>
+<text x="54.0" y="197.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >小说……《三体》系列小说包括</text>
+<text x="54.0" y="218.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《三体》、《三体Ⅱ：黑暗森林》</text>
+<text x="54.0" y="239.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >和《三体Ⅲ：死神永生》……</text>
+<text x="54.0" y="272.0" text-anchor="start" font-size="13" font-weight="700" fill="#c97a12" >写成一段介绍，没回答「有没有」</text>
+<text x="54.0" y="290.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >114 个 token</text>
+<rect x="330" y="152" width="270" height="150" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="344.0" y="176.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >是的，有很多科幻小说和作品都与</text>
+<text x="344.0" y="197.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《三体》一样具有影响力……</text>
+<text x="344.0" y="218.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >1.《银河帝国》系列（阿西莫夫）</text>
+<text x="344.0" y="239.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >5.《流浪地球》（刘慈欣著）……</text>
+<text x="344.0" y="272.0" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e" >正面回答，列出书单</text>
+<text x="344.0" y="290.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >174 个 token</text>
+<text x="40.0" y="336.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" >问：《三体》的作者是谁？</text>
+<rect x="40" y="346" width="270" height="150" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="54.0" y="370.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《三体》的作者是刘慈欣。刘慈欣是</text>
+<text x="54.0" y="391.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >中国当代科幻小说作家，他的作品</text>
+<text x="54.0" y="412.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >以独特的想象力和深刻的哲学思考</text>
+<text x="54.0" y="433.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >著称……</text>
+<text x="54.0" y="466.0" text-anchor="start" font-size="13" font-weight="700" fill="#c97a12" >答对了，接着写成百科词条</text>
+<text x="54.0" y="484.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >97 个 token</text>
+<rect x="330" y="346" width="270" height="150" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="344.0" y="370.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《三体》的作者是刘慈欣。</text>
+<text x="344.0" y="466.0" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e" >一句话答完</text>
+<text x="344.0" y="484.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >12 个 token</text>
+<text x="40.0" y="530.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" >问：推荐一本适合十岁孩子读的书。</text>
+<rect x="40" y="540" width="270" height="150" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="54.0" y="564.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《小王子》是一本适合十岁孩子读</text>
+<text x="54.0" y="585.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >的书。这本书由法国作家安托万·</text>
+<text x="54.0" y="606.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >德·圣埃克苏佩里所著，讲述了一个</text>
+<text x="54.0" y="627.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >来自外星球的小王子的故事……</text>
+<text x="54.0" y="660.0" text-anchor="start" font-size="13" font-weight="700" fill="#c97a12" >答了，但像在写书评</text>
+<text x="54.0" y="678.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >107 个 token</text>
+<rect x="330" y="540" width="270" height="150" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="344.0" y="564.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >《哈利·波特》系列，作者J.K.罗琳。</text>
+<text x="344.0" y="585.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >这本书是关于一个孤儿在魔法世界</text>
+<text x="344.0" y="606.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >中的冒险故事，充满了奇幻、幽默</text>
+<text x="344.0" y="627.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" >和友谊的主题……</text>
+<text x="344.0" y="660.0" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e" >直接推荐，说一句理由</text>
+<text x="344.0" y="678.0" text-anchor="start" font-size="12" font-weight="400" fill="#8b949e" >50 个 token</text>
+<text x="320.0" y="712.0" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a" >基座模型知道答案，但在接着写一篇文章；指令模型知道自己在回答问题，长短跟着问题走</text>
+</svg>

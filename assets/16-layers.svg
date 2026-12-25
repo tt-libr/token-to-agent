@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="528" viewBox="0 0 640 528" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="528" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">让格式不出错的三层办法</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">越往下越可靠；三层可以叠着用</text>
+<rect x="40" y="100" width="560" height="96" rx="12" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="40" y="100" width="5" height="96" rx="2" fill="#3b6fd8"/>
+<text x="60.0" y="132.0" text-anchor="start" font-size="17" font-weight="700" fill="#3b6fd8">第一层：prompt 和例子</text>
+<text x="60.0" y="160.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">写死格式、给完整样例、加例子、温度调低、打开 JSON 模式</text>
+<text x="60.0" y="184.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">效果：出错率能压低，但只是「请求」，保证不了</text>
+<line x1="320" y1="198" x2="320" y2="214" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="218" width="560" height="96" rx="12" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<rect x="40" y="218" width="5" height="96" rx="2" fill="#c97a12"/>
+<text x="60.0" y="250.0" text-anchor="start" font-size="17" font-weight="700" fill="#c97a12">第二层：校验 + 重试</text>
+<text x="60.0" y="278.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">程序检查：能不能解析、字段对不对、每个值合不合规则</text>
+<text x="60.0" y="302.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">不合格：先自己清理，还不行就带着错误信息让它重写，再不行就兜底</text>
+<line x1="320" y1="316" x2="320" y2="332" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="336" width="560" height="96" rx="12" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="40" y="336" width="5" height="96" rx="2" fill="#2a8a3e"/>
+<text x="60.0" y="368.0" text-anchor="start" font-size="17" font-weight="700" fill="#2a8a3e">第三层：约束解码</text>
+<text x="60.0" y="396.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">每写一个 token 之前，推理程序把「写了就会坏格式」的 token 划掉</text>
+<text x="60.0" y="420.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">效果：格式百分之百符合规定，但只管格式，不管内容对不对</text>
+<rect x="40" y="450" width="560" height="54" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="320.0" y="483.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f2328">为什么 prompt 保证不了：它只能把错的 token 压低，压不到 0</text>
+</svg>

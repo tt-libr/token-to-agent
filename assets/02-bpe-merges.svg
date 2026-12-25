@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1078" viewBox="0 0 640 1078" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="1078" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">编字典：BPE 一轮一轮地合并</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">每一轮：数所有相邻的对 → 挑次数最多的一对 → 粘成一块</text>
+<rect x="24" y="100" width="592" height="34" rx="8" fill="#f6f8fa"/>
+<text x="40" y="123" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">第 1 轮</text>
+<text x="600" y="123" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">开始时词表 8 项</text>
+<text x="118.0" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻小说 ×10</text>
+<rect x="40" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="58.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科</text>
+<rect x="80" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="98.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">幻</text>
+<rect x="120" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="138.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小</text>
+<rect x="160" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="178.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">说</text>
+<text x="279.33333333333337" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">推理小说 ×6</text>
+<rect x="201.33333333333334" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="219.33333333333334" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">推</text>
+<rect x="241.33333333333334" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="259.33333333333337" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">理</text>
+<rect x="281.33333333333337" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="299.33333333333337" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小</text>
+<rect x="321.33333333333337" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="339.33333333333337" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">说</text>
+<text x="420.6666666666667" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">小说集 ×4</text>
+<rect x="362.6666666666667" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="380.6666666666667" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小</text>
+<rect x="402.6666666666667" y="164" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="420.6666666666667" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">说</text>
+<rect x="442.6666666666667" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="460.6666666666667" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">集</text>
+<text x="542.0" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻片 ×5</text>
+<rect x="484.0" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="502.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科</text>
+<rect x="524.0" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="542.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">幻</text>
+<rect x="564.0" y="164" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="582.0" y="186" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">片</text>
+<text x="150" y="224" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">小 + 说</text>
+<rect x="162" y="210" width="260" height="17" rx="4" fill="#3b6fd8"/>
+<text x="430" y="224" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">20</text>
+<text x="150" y="248" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">科 + 幻</text>
+<rect x="162" y="234" width="195" height="17" rx="4" fill="#c8d6f5"/>
+<text x="365" y="248" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">15</text>
+<text x="150" y="272" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">幻 + 小</text>
+<rect x="162" y="258" width="130" height="17" rx="4" fill="#c8d6f5"/>
+<text x="300" y="272" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">10</text>
+<text x="150" y="296" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">推 + 理</text>
+<rect x="162" y="282" width="78" height="17" rx="4" fill="#c8d6f5"/>
+<text x="248" y="296" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">6</text>
+<text x="162" y="318" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">……还有 3 对，次数更少</text>
+<text x="40" y="342" text-anchor="start" font-size="14" font-weight="700" fill="#3b6fd8">小 + 说 最多（20 次）→ 粘成新 token「小说」，词表 8 → 9 项</text>
+<rect x="24" y="368" width="592" height="34" rx="8" fill="#f6f8fa"/>
+<text x="40" y="391" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">第 2 轮</text>
+<text x="600" y="391" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">开始时词表 9 项</text>
+<text x="109.0" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻小说 ×10</text>
+<rect x="40" y="432" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="58.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科</text>
+<rect x="80" y="432" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="98.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">幻</text>
+<rect x="120" y="432" width="58" height="32" rx="5" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="149.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">小说</text>
+<text x="270.33333333333337" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">推理小说 ×6</text>
+<rect x="201.33333333333334" y="432" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="219.33333333333334" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">推</text>
+<rect x="241.33333333333334" y="432" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="259.33333333333337" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">理</text>
+<rect x="281.33333333333337" y="432" width="58" height="32" rx="5" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="310.33333333333337" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">小说</text>
+<text x="411.6666666666667" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">小说集 ×4</text>
+<rect x="362.6666666666667" y="432" width="58" height="32" rx="5" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="391.6666666666667" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">小说</text>
+<rect x="424.6666666666667" y="432" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="442.6666666666667" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">集</text>
+<text x="542.0" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻片 ×5</text>
+<rect x="484.0" y="432" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="502.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科</text>
+<rect x="524.0" y="432" width="36" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="542.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">幻</text>
+<rect x="564.0" y="432" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="582.0" y="454" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">片</text>
+<text x="150" y="492" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">科 + 幻</text>
+<rect x="162" y="478" width="195" height="17" rx="4" fill="#3b6fd8"/>
+<text x="365" y="492" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">15</text>
+<text x="150" y="516" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">幻 + 小说</text>
+<rect x="162" y="502" width="130" height="17" rx="4" fill="#c8d6f5"/>
+<text x="300" y="516" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">10</text>
+<text x="150" y="540" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">推 + 理</text>
+<rect x="162" y="526" width="78" height="17" rx="4" fill="#c8d6f5"/>
+<text x="248" y="540" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">6</text>
+<text x="150" y="564" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">理 + 小说</text>
+<rect x="162" y="550" width="78" height="17" rx="4" fill="#c8d6f5"/>
+<text x="248" y="564" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">6</text>
+<text x="162" y="586" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">……还有 2 对，次数更少</text>
+<text x="40" y="610" text-anchor="start" font-size="14" font-weight="700" fill="#3b6fd8">科 + 幻 最多（15 次）→ 粘成新 token「科幻」，词表 9 → 10 项</text>
+<rect x="24" y="636" width="592" height="34" rx="8" fill="#f6f8fa"/>
+<text x="40" y="659" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">第 3 轮</text>
+<text x="600" y="659" text-anchor="end" font-size="13" font-weight="400" fill="#57606a">开始时词表 10 项</text>
+<text x="100.0" y="692" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻小说 ×10</text>
+<rect x="40" y="700" width="58" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="69.0" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科幻</text>
+<rect x="102" y="700" width="58" height="32" rx="5" fill="#fff6e5" stroke="#c97a12" stroke-width="2.5"/>
+<text x="131.0" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小说</text>
+<text x="264.33333333333337" y="692" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">推理小说 ×6</text>
+<rect x="195.33333333333334" y="700" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="213.33333333333334" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">推</text>
+<rect x="235.33333333333334" y="700" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="253.33333333333334" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">理</text>
+<rect x="275.33333333333337" y="700" width="58" height="32" rx="5" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="304.33333333333337" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小说</text>
+<text x="417.6666666666667" y="692" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">小说集 ×4</text>
+<rect x="368.6666666666667" y="700" width="58" height="32" rx="5" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="397.6666666666667" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小说</text>
+<rect x="430.6666666666667" y="700" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="448.6666666666667" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">集</text>
+<text x="551.0" y="692" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻片 ×5</text>
+<rect x="502.0" y="700" width="58" height="32" rx="5" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="531.0" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">科幻</text>
+<rect x="564.0" y="700" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="582.0" y="722" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">片</text>
+<text x="150" y="760" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">科幻 + 小说</text>
+<rect x="162" y="746" width="130" height="17" rx="4" fill="#3b6fd8"/>
+<text x="300" y="760" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">10</text>
+<text x="150" y="784" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">推 + 理</text>
+<rect x="162" y="770" width="78" height="17" rx="4" fill="#c8d6f5"/>
+<text x="248" y="784" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">6</text>
+<text x="150" y="808" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">理 + 小说</text>
+<rect x="162" y="794" width="78" height="17" rx="4" fill="#c8d6f5"/>
+<text x="248" y="808" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">6</text>
+<text x="150" y="832" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">科幻 + 片</text>
+<rect x="162" y="818" width="65" height="17" rx="4" fill="#c8d6f5"/>
+<text x="235" y="832" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">5</text>
+<text x="162" y="854" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">……还有 1 对，次数更少</text>
+<text x="40" y="878" text-anchor="start" font-size="14" font-weight="700" fill="#3b6fd8">科幻 + 小说 最多（10 次）→ 粘成新 token「科幻小说」，词表 10 → 11 项</text>
+<rect x="24" y="904" width="592" height="34" rx="8" fill="#e8f5ec"/>
+<text x="40" y="927" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">合并 3 轮，词表到 11 项，停</text>
+<text x="91.0" y="960" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻小说 ×10</text>
+<rect x="40" y="968" width="102" height="32" rx="5" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="91.0" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">科幻小说</text>
+<text x="252.33333333333334" y="960" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">推理小说 ×6</text>
+<rect x="183.33333333333334" y="968" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="201.33333333333334" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">推</text>
+<rect x="223.33333333333334" y="968" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="241.33333333333334" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">理</text>
+<rect x="263.33333333333337" y="968" width="58" height="32" rx="5" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="292.33333333333337" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小说</text>
+<text x="411.6666666666667" y="960" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">小说集 ×4</text>
+<rect x="362.6666666666667" y="968" width="58" height="32" rx="5" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="391.6666666666667" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">小说</text>
+<rect x="424.6666666666667" y="968" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="442.6666666666667" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">集</text>
+<text x="551.0" y="960" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">科幻片 ×5</text>
+<rect x="502.0" y="968" width="58" height="32" rx="5" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="531.0" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">科幻</text>
+<rect x="564.0" y="968" width="36" height="32" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="582.0" y="990" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">片</text>
+<text x="40" y="1022" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">合并规则（按顺序记下）：① 小 + 说 → 小说　② 科 + 幻 → 科幻　③ 科幻 + 小说 → 科幻小说</text>
+<rect x="40" y="1040" width="16" height="16" rx="3" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="62" y="1053" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">本轮要粘的一对</text>
+<rect x="180" y="1040" width="16" height="16" rx="3" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="1"/>
+<text x="202" y="1053" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">上一轮刚粘好的</text>
+<rect x="320" y="1040" width="16" height="16" rx="3" fill="#dce6fa" stroke="#9db6ea" stroke-width="1"/>
+<text x="342" y="1053" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">更早粘好的</text>
+<rect x="460" y="1040" width="16" height="16" rx="3" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="482" y="1053" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">单个字</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="596" viewBox="0 0 640 596" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="596" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">用奖励模型训练：自己写，按分数改</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">没有标准答案，就把自己抽中的字当答案：高分调高，低分调低</text>
+<text x="40.0" y="110.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">① 同一个问题，抽签写出 4 个回答，奖励模型打分</text>
+<text x="52.0" y="142.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">回答 1</text>
+<text x="110.0" y="142.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">有，推荐《球状闪电》，也是刘慈欣写的……</text>
+<text x="440.0" y="142.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">+2.1</text>
+<text x="600.0" y="142.0" text-anchor="end" font-size="13" font-weight="700" fill="#2a8a3e">比平均 +1.6</text>
+<text x="52.0" y="172.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">回答 2</text>
+<text x="110.0" y="172.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">有，可以看看阿西莫夫的书</text>
+<text x="440.0" y="172.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">+1.0</text>
+<text x="600.0" y="172.0" text-anchor="end" font-size="13" font-weight="700" fill="#2a8a3e">比平均 +0.5</text>
+<text x="52.0" y="202.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">回答 3</text>
+<text x="110.0" y="202.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">《三体》是刘慈欣的长篇科幻……</text>
+<text x="440.0" y="202.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">-0.5</text>
+<text x="600.0" y="202.0" text-anchor="end" font-size="13" font-weight="700" fill="#cf4a42">比平均 -1.0</text>
+<text x="52.0" y="232.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">回答 4</text>
+<text x="110.0" y="232.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">《三体》获得过雨果奖……</text>
+<text x="440.0" y="232.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">-0.6</text>
+<text x="600.0" y="232.0" text-anchor="end" font-size="13" font-weight="700" fill="#cf4a42">比平均 -1.1</text>
+<text x="440.0" y="118.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">得分</text>
+<text x="600.0" y="118.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">平均分 0.5</text>
+<text x="40.0" y="282.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">② 写第一个字时的可能性表：按分数改</text>
+<text x="100.0" y="324.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">《</text>
+<rect x="110" y="304" width="168.0" height="14" rx="3" fill="#b6c0cc"/>
+<text x="284.0" y="316.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">改之前 40%</text>
+<rect x="110" y="322" width="142.8" height="14" rx="3" fill="#cf4a42"/>
+<text x="258.8" y="334.0" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">改之后 34%</text>
+<text x="600.0" y="326.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#cf4a42">回答 3、4 抽中它，低于平均 → 调低</text>
+<text x="100.0" y="370.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">有</text>
+<rect x="110" y="350" width="126.0" height="14" rx="3" fill="#b6c0cc"/>
+<text x="242.0" y="362.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">改之前 30%</text>
+<rect x="110" y="368" width="155.4" height="14" rx="3" fill="#2a8a3e"/>
+<text x="271.4" y="380.0" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">改之后 37%</text>
+<text x="600.0" y="372.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#2a8a3e">回答 1、2 抽中它，高于平均 → 调高</text>
+<text x="100.0" y="416.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">是</text>
+<rect x="110" y="396" width="84.0" height="14" rx="3" fill="#b6c0cc"/>
+<text x="200.0" y="408.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">改之前 20%</text>
+<rect x="110" y="414" width="79.8" height="14" rx="3" fill="#cf4a42"/>
+<text x="195.8" y="426.0" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">改之后 19%</text>
+<text x="100.0" y="462.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">推荐</text>
+<rect x="110" y="442" width="42.0" height="14" rx="3" fill="#b6c0cc"/>
+<text x="158.0" y="454.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">改之前 10%</text>
+<rect x="110" y="460" width="42.0" height="14" rx="3" fill="#8fb3e8"/>
+<text x="158.0" y="472.0" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">改之后 10%</text>
+<rect x="40.0" y="498.0" width="560.0" height="76.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="528.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">回答里每一个位置都这样改。好得越多（比平均分高得越多），调得越多</text>
+<text x="56.0" y="552.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">下次再问，写出「回答 1 那种」好回答的机会就变大了（数字是示意）</text>
+</svg>

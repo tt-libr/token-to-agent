@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="530" viewBox="0 0 640 530" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="530" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">五个版本，同一套 24 道测试题</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">只列出至少有一个版本没答好的 6 道，其余 18 道五个版本都对</text>
+<text x="285.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">v1</text>
+<text x="285.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">原话</text>
+<text x="355.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">v2</text>
+<text x="355.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">书目成句</text>
+<text x="425.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">v3</text>
+<text x="425.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">+改写</text>
+<text x="495.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">v4</text>
+<text x="495.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">+混合</text>
+<text x="565.0" y="110.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">v5</text>
+<text x="565.0" y="128.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#57606a">+重排</text>
+<text x="40.0" y="168.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">你们几点关门？</text>
+<rect x="256" y="146" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="285.0" y="168.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="326" y="146" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="355.0" y="168.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="396" y="146" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="425.0" y="168.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="466" y="146" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="495.0" y="168.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="536" y="146" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="565.0" y="168.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="210.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">周一下午能买到《三体》吗？</text>
+<rect x="256" y="188" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="285.0" y="210.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="326" y="188" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="355.0" y="210.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="396" y="188" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="425.0" y="210.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="466" y="188" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="495.0" y="210.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="536" y="188" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="565.0" y="210.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<text x="40.0" y="252.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">公司买 30 本，有优惠吗？</text>
+<rect x="256" y="230" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="285.0" y="252.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="326" y="230" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="355.0" y="252.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="396" y="230" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="425.0" y="252.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="466" y="230" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="495.0" y="252.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="536" y="230" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="565.0" y="252.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="294.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">怎么办会员？</text>
+<rect x="256" y="272" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="285.0" y="294.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="326" y="272" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="355.0" y="294.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="396" y="272" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="425.0" y="294.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="466" y="272" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="495.0" y="294.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="536" y="272" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="565.0" y="294.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="336.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">寄到外地运费多少？</text>
+<rect x="256" y="314" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="285.0" y="336.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="326" y="314" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="355.0" y="336.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="396" y="314" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="425.0" y="336.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="466" y="314" width="58" height="32" rx="7" fill="#fff6e5" stroke="#c97a12" stroke-width="1"/>
+<text x="495.0" y="336.0" text-anchor="middle" font-size="16" font-weight="700" fill="#c97a12">◐</text>
+<rect x="536" y="314" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="565.0" y="336.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="40.0" y="378.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">你们卖二手书吗？</text>
+<rect x="256" y="356" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="285.0" y="378.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="326" y="356" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="355.0" y="378.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="396" y="356" width="58" height="32" rx="7" fill="#fdecea" stroke="#cf4a42" stroke-width="1"/>
+<text x="425.0" y="378.0" text-anchor="middle" font-size="16" font-weight="700" fill="#cf4a42">✗</text>
+<rect x="466" y="356" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="495.0" y="378.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<rect x="536" y="356" width="58" height="32" rx="7" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1"/>
+<text x="565.0" y="378.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a8a3e">✓</text>
+<line x1="40" y1="400" x2="600" y2="400" stroke="#d0d7de"/>
+<text x="40.0" y="430.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">全部找到@3</text>
+<text x="285.0" y="430.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">21/24</text>
+<text x="355.0" y="430.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">21/24</text>
+<text x="425.0" y="430.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">22/24</text>
+<text x="495.0" y="430.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">22/24</text>
+<text x="565.0" y="430.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">24/24</text>
+<text x="40.0" y="464.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#1f2328">第一名命中</text>
+<text x="285.0" y="464.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">19/24</text>
+<text x="355.0" y="464.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">19/24</text>
+<text x="425.0" y="464.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">19/24</text>
+<text x="495.0" y="464.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">22/24</text>
+<text x="565.0" y="464.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">23/24</text>
+<rect x="40" y="484" width="24" height="22" rx="5" fill="#e8f5ec" stroke="#2a8a3e"/>
+<text x="52.0" y="500.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2a8a3e">✓</text>
+<text x="72.0" y="500.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">排第一的就是需要的块</text>
+<rect x="230" y="484" width="24" height="22" rx="5" fill="#fff6e5" stroke="#c97a12"/>
+<text x="242.0" y="500.0" text-anchor="middle" font-size="13" font-weight="700" fill="#c97a12">◐</text>
+<text x="262.0" y="500.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">进了前 3，但不是第一</text>
+<rect x="420" y="484" width="24" height="22" rx="5" fill="#fdecea" stroke="#cf4a42"/>
+<text x="432.0" y="500.0" text-anchor="middle" font-size="13" font-weight="700" fill="#cf4a42">✗</text>
+<text x="452.0" y="500.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">需要的块没找全</text>
+</svg>

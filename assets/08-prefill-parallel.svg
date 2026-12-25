@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="488" viewBox="0 0 640 488" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="488" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">后面依赖前面，为什么还能同时算？</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">依赖是按层排队的，不是按 token 排队的</text>
+<text x="32" y="135" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">第 2 层输出</text>
+<rect x="150" y="110" width="90" height="40" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="195.0" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">b1</text>
+<rect x="260" y="110" width="90" height="40" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="305.0" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">b2</text>
+<rect x="370" y="110" width="90" height="40" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="415.0" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">b3</text>
+<rect x="480" y="110" width="90" height="40" rx="8" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="525.0" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">b4</text>
+<text x="32" y="227" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">第 1 层输出</text>
+<rect x="150" y="202" width="90" height="40" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="195.0" y="227" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">a1</text>
+<rect x="260" y="202" width="90" height="40" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="305.0" y="227" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">a2</text>
+<rect x="370" y="202" width="90" height="40" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="415.0" y="227" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">a3</text>
+<rect x="480" y="202" width="90" height="40" rx="8" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="525.0" y="227" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">a4</text>
+<text x="32" y="319" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">查表得到的向量</text>
+<rect x="150" y="294" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="195.0" y="319" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">e1</text>
+<rect x="260" y="294" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="305.0" y="319" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">e2</text>
+<rect x="370" y="294" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="415.0" y="319" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">e3</text>
+<rect x="480" y="294" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="525.0" y="319" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">e4</text>
+<line x1="195.0" y1="294" x2="415.0" y2="242" stroke="#3b6fd8" stroke-width="1.6" marker-end="url(#ab)"/>
+<line x1="305.0" y1="294" x2="415.0" y2="242" stroke="#3b6fd8" stroke-width="1.6" marker-end="url(#ab)"/>
+<line x1="415.0" y1="294" x2="415.0" y2="242" stroke="#3b6fd8" stroke-width="1.6" marker-end="url(#ab)"/>
+<text x="467.0" y="272" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8">a3 = 看(e1, e2, e3)</text>
+<text x="195.0" y="358" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">有没有</text>
+<text x="305.0" y="358" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">像</text>
+<text x="415.0" y="358" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">《</text>
+<text x="525.0" y="358" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">三</text>
+<text x="32" y="390" text-anchor="start" font-size="13" font-weight="400" fill="#3b6fd8">· a3 要的是 e1、e2、e3，也就是前面 token 在这一层的输入，一开始就全有了</text>
+<text x="32" y="416" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8">· 所以同一层的 a1～a4 可以同时算：同一层里并行</text>
+<text x="32" y="442" text-anchor="start" font-size="13" font-weight="700" fill="#c97a12">· 第 2 层要用 a1～a4，得等第 1 层全部算完：层和层之间排队</text>
+</svg>

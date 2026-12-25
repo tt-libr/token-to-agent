@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+
+# 运行时生成或下载的文件
+code/07-build-gpt/ci.song.*.json
+code/25-harness/progress.json
+code/26-agent-eval/failures.json

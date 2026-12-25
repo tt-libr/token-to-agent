@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="842" viewBox="0 0 640 842" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="842" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">大模型是怎么写出一段回答的</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">每写一个 token，就转一圈（以 DeepSeek 第 1 轮的真实数字为例）</text>
+<rect x="120.0" y="96" width="400" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="138.0" y="122" text-anchor="start" font-size="14" font-weight="400" fill="#57606a">① 当前的前文</text>
+<text x="320" y="154" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">顾客：有没有像《三体》这样的科幻小说？</text>
+<line x1="320" y1="182" x2="320" y2="208" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="120.0" y="212" width="400" height="74" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<text x="320" y="244" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">② 模型</text>
+<text x="320" y="268" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">读完全部前文，给词表里每个 token 算一个可能性</text>
+<line x1="320" y1="288" x2="320" y2="314" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="120.0" y="318" width="400" height="150" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="138.0" y="344" text-anchor="start" font-size="14" font-weight="400" fill="#57606a">③ 可能性表（加起来正好 100%）</text>
+<text x="216.0" y="376" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">有</text>
+<rect x="228.0" y="362" width="218.4" height="18" rx="4" fill="#3b6fd8"/>
+<text x="454.4" y="376" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">52%</text>
+<text x="216.0" y="402" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">当然</text>
+<rect x="228.0" y="388" width="117.60000000000001" height="18" rx="4" fill="#b8cbf3"/>
+<text x="353.6" y="402" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">28%</text>
+<text x="216.0" y="428" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">可以</text>
+<rect x="228.0" y="414" width="21.0" height="18" rx="4" fill="#b8cbf3"/>
+<text x="257.0" y="428" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">5%</text>
+<text x="216.0" y="454" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">其他所有</text>
+<rect x="228.0" y="440" width="63.0" height="18" rx="4" fill="#b8cbf3"/>
+<text x="299.0" y="454" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">15%</text>
+<line x1="320" y1="470" x2="320" y2="496" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="120.0" y="500" width="400" height="54" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="320" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">④ 挑一个：这里挑第一名 →「有」</text>
+<line x1="320" y1="556" x2="320" y2="580" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<polygon points="320,582 435.0,624.0 320,666 205.0,624.0" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<text x="320" y="629.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">是〔结束〕吗？</text>
+<line x1="435.0" y1="624.0" x2="475.0" y2="624.0" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<text x="449.0" y="614.0" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">是</text>
+<rect x="479.0" y="598.0" width="120" height="52" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="539.0" y="630.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">停，回答写完</text>
+<line x1="320" y1="666" x2="320" y2="696" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<text x="330" y="686" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">否</text>
+<rect x="120.0" y="700" width="400" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="138.0" y="726" text-anchor="start" font-size="14" font-weight="400" fill="#57606a">⑤ 把它接到前文后面</text>
+<text x="320" y="758" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">…科幻小说？ 助手：<tspan fill="#3b6fd8">有</tspan></text>
+<path d="M120.0,742 H74.0 V138 H114.0" fill="none" stroke="#57606a" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<text x="64.0" y="419.0" font-size="13" fill="#57606a" text-anchor="middle" transform="rotate(-90 64.0 419.0)">下一轮：前文变长一个 token</text>
+<text x="320" y="816" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">模型只负责第 ② 步；挑哪个、要不要停、往后接，都是外面的程序在做</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="440" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">微调一个 7B 模型，要多少显存</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">不算中间结果；每个参数：本身 2 字节、梯度 2 字节、优化器笔记 12 字节</text>
+<text x="136.0" y="134.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">全量微调</text>
+<rect x="150.0" y="118" width="49.0" height="26" fill="#3b6fd8" fill-opacity="0.8"/>
+<rect x="199.0" y="118" width="49.0" height="26" fill="#c97a12" fill-opacity="0.8"/>
+<rect x="248.0" y="118" width="294.0" height="26" fill="#7a4fc9" fill-opacity="0.8"/>
+<text x="395.0" y="136.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">优化器笔记</text>
+<text x="600.0" y="136.0" text-anchor="end" font-size="13.5" font-weight="700" fill="#1f2328">112 GB</text>
+<text x="136.0" y="190.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">LoRA</text>
+<rect x="150.0" y="174" width="49.0" height="26" fill="#3b6fd8" fill-opacity="0.8"/>
+<rect x="199.0" y="174" width="3.0" height="26" fill="#2a8a3e" fill-opacity="0.8"/>
+<text x="600.0" y="192.0" text-anchor="end" font-size="13.5" font-weight="700" fill="#1f2328">约 14.3 GB</text>
+<text x="136.0" y="246.0" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">QLoRA</text>
+<rect x="150.0" y="230" width="12.2" height="26" fill="#3b6fd8" fill-opacity="0.8"/>
+<rect x="162.2" y="230" width="3.0" height="26" fill="#2a8a3e" fill-opacity="0.8"/>
+<text x="600.0" y="248.0" text-anchor="end" font-size="13.5" font-weight="700" fill="#1f2328">约 3.8 GB</text>
+<line x1="206.0" y1="104" x2="206.0" y2="272" stroke="#cf4a42" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="234.0" y1="104" x2="234.0" y2="272" stroke="#cf4a42" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="202.0" y="288.0" text-anchor="end" font-size="12" font-weight="700" fill="#cf4a42">16 GB</text>
+<text x="238.0" y="288.0" text-anchor="start" font-size="12" font-weight="700" fill="#cf4a42">24 GB 显卡</text>
+<rect x="150" y="308" width="12" height="12" fill="#3b6fd8" fill-opacity="0.8"/>
+<text x="168.0" y="319.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">参数本身</text>
+<rect x="228" y="308" width="12" height="12" fill="#c97a12" fill-opacity="0.8"/>
+<text x="246.0" y="319.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">梯度</text>
+<rect x="282" y="308" width="12" height="12" fill="#7a4fc9" fill-opacity="0.8"/>
+<text x="300.0" y="319.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">优化器笔记</text>
+<rect x="372" y="308" width="12" height="12" fill="#2a8a3e" fill-opacity="0.8"/>
+<text x="390.0" y="319.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">调价单（LoRA 要练的）</text>
+<rect x="40.0" y="338.0" width="560.0" height="80.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56.0" y="368.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 冻住的参数不用存梯度和优化器笔记，每个只占 2 字节：省下的就是这两项</text>
+<text x="56.0" y="394.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 再把冻住的参数压成 4 bit，就是 QLoRA，一张 16 GB 的显卡能练 7B 模型</text>
+</svg>

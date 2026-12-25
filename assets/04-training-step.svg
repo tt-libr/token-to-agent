@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="724" viewBox="0 0 640 724" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf4a42"/></marker></defs>
+<rect width="640" height="724" rx="16" fill="#ffffff"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">训练的一步：做题 → 判卷 → 追责 → 修改</text>
+<text x="320" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">以「《三体》是刘慈欣写的」→ 科幻 为例（Qwen2.5-0.5B 的真实数字）</text>
+<rect x="110" y="92" width="470" height="56" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="345.0" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">输入：《三体》是刘慈欣写的</text>
+<text x="345.0" y="138" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">正确答案（就是原文里的下一个词）：科幻</text>
+<line x1="345.0" y1="148" x2="345.0" y2="170" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110" y="172" width="470" height="150" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="2"/>
+<text x="128" y="200" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">① 前向传播</text>
+<text x="562" y="200" text-anchor="end" font-size="15" font-weight="700" fill="#3b6fd8">做题</text>
+<text x="128" y="226" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">查 embedding 表 → 各层加工 → 可能性表：</text>
+<text x="128" y="258" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">科幻</text>
+<rect x="164" y="246" width="54.0" height="14" rx="3" fill="#cf4a42"/>
+<text x="164" y="280" text-anchor="start" font-size="13" font-weight="700" fill="#cf4a42">45%</text>
+<text x="240" y="258" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">哪</text>
+<rect x="276" y="246" width="7.199999999999999" height="14" rx="3" fill="#b6c8ee"/>
+<text x="276" y="280" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">6%</text>
+<text x="352" y="258" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">长</text>
+<rect x="388" y="246" width="6.0" height="14" rx="3" fill="#b6c8ee"/>
+<text x="388" y="280" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">5%</text>
+<text x="464" y="258" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">其他</text>
+<rect x="500" y="246" width="52.8" height="14" rx="3" fill="#b6c8ee"/>
+<text x="500" y="280" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">44%</text>
+<text x="128" y="308" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">正确答案科幻排第一，但只拿到 45%，一半多分给了别的 token</text>
+<line x1="345.0" y1="322" x2="345.0" y2="342" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110" y="344" width="470" height="92" rx="10" fill="#fdeceb" stroke="#cf4a42" stroke-width="2"/>
+<text x="128" y="372" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">② 损失</text>
+<text x="562" y="372" text-anchor="end" font-size="15" font-weight="700" fill="#cf4a42">判卷</text>
+<text x="128" y="400" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">正确答案只得了 45% → 损失 = −ln(0.45) ≈ 0.8</text>
+<text x="128" y="422" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">给正确答案的可能性越低，损失越大；全对时损失是 0</text>
+<line x1="345.0" y1="436" x2="345.0" y2="456" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110" y="458" width="470" height="92" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="2"/>
+<text x="128" y="486" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">③ 反向传播</text>
+<text x="562" y="486" text-anchor="end" font-size="15" font-weight="700" fill="#c97a12">追责</text>
+<text x="128" y="514" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">从损失往回，沿路把每一段的影响相乘，</text>
+<text x="128" y="536" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">一次算出每个参数的梯度。只算梯度，不改参数</text>
+<line x1="345.0" y1="550" x2="345.0" y2="570" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="110" y="572" width="470" height="92" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="2"/>
+<text x="128" y="600" text-anchor="start" font-size="17" font-weight="700" fill="#1f2328">④ 优化器</text>
+<text x="562" y="600" text-anchor="end" font-size="15" font-weight="700" fill="#2a8a3e">修改</text>
+<text x="128" y="628" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">每个参数：新值 = 旧值 − 学习率 × 梯度</text>
+<text x="128" y="650" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">改完之后，科幻的可能性会高一点，损失会低一点</text>
+<path d="M110,618 H60 V212 H106" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<text transform="translate(48,412.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#57606a">换下一段资料，重复几百万次</text>
+<text x="320" y="698" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">前向、损失、反向、修改，四步合起来才是训练的「一步」</text>
+</svg>

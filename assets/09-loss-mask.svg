@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="554" viewBox="0 0 640 554" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="554" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">损失掩码：只对回答算损失</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">Qwen2.5-1.5B-Instruct 给一段两轮对话每个位置算出的真实损失</text>
+<line x1="60" y1="340.0" x2="608" y2="340.0" stroke="#eef1f4"/>
+<text x="52.0" y="344.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >0</text>
+<line x1="60" y1="290.0" x2="608" y2="290.0" stroke="#eef1f4"/>
+<text x="52.0" y="294.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >5</text>
+<line x1="60" y1="240.0" x2="608" y2="240.0" stroke="#eef1f4"/>
+<text x="52.0" y="244.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >10</text>
+<line x1="60" y1="190.0" x2="608" y2="190.0" stroke="#eef1f4"/>
+<text x="52.0" y="194.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >15</text>
+<line x1="60" y1="140.0" x2="608" y2="140.0" stroke="#eef1f4"/>
+<text x="52.0" y="144.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >20</text>
+<rect x="61.0" y="154.1" width="5.5" height="185.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="68.5" y="296.0" width="5.5" height="44.0" rx="1.5" fill="#b6c0cc"/>
+<rect x="76.0" y="240.1" width="5.5" height="99.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="83.5" y="211.6" width="5.5" height="128.4" rx="1.5" fill="#b6c0cc"/>
+<rect x="91.0" y="285.9" width="5.5" height="54.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="98.5" y="311.0" width="5.5" height="29.0" rx="1.5" fill="#b6c0cc"/>
+<rect x="106.0" y="336.2" width="5.5" height="3.8" rx="1.5" fill="#b6c0cc"/>
+<rect x="113.5" y="331.1" width="5.5" height="8.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="121.1" y="336.8" width="5.5" height="3.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="128.6" y="334.1" width="5.5" height="5.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="136.1" y="265.8" width="5.5" height="74.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="143.6" y="216.2" width="5.5" height="123.8" rx="1.5" fill="#b6c0cc"/>
+<rect x="151.1" y="295.7" width="5.5" height="44.3" rx="1.5" fill="#b6c0cc"/>
+<rect x="158.6" y="318.2" width="5.5" height="21.8" rx="1.5" fill="#b6c0cc"/>
+<rect x="166.1" y="308.1" width="5.5" height="31.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="173.6" y="143.9" width="5.5" height="196.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="181.1" y="325.9" width="5.5" height="14.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="188.6" y="192.2" width="5.5" height="147.8" rx="1.5" fill="#b6c0cc"/>
+<rect x="196.1" y="269.8" width="5.5" height="70.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="203.6" y="289.7" width="5.5" height="50.3" rx="1.5" fill="#b6c0cc"/>
+<rect x="211.1" y="275.7" width="5.5" height="64.3" rx="1.5" fill="#b6c0cc"/>
+<rect x="218.6" y="245.4" width="5.5" height="94.6" rx="1.5" fill="#b6c0cc"/>
+<rect x="226.2" y="338.4" width="5.5" height="1.6" rx="1.5" fill="#b6c0cc"/>
+<rect x="233.7" y="307.3" width="5.5" height="32.7" rx="1.5" fill="#b6c0cc"/>
+<rect x="241.2" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="248.7" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="256.2" y="322.8" width="5.5" height="17.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="263.7" y="335.6" width="5.5" height="4.4" rx="1.5" fill="#b6c0cc"/>
+<rect x="271.2" y="337.6" width="5.5" height="2.4" rx="1.5" fill="#b6c0cc"/>
+<rect x="278.7" y="322.0" width="5.5" height="18.0" rx="1.5" fill="#b6c0cc"/>
+<rect x="286.2" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="293.7" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="301.2" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="308.7" y="217.8" width="5.5" height="122.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="316.2" y="240.9" width="5.5" height="99.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="323.7" y="330.7" width="5.5" height="9.3" rx="1.5" fill="#2a8a3e"/>
+<rect x="331.2" y="320.9" width="5.5" height="19.1" rx="1.5" fill="#2a8a3e"/>
+<rect x="338.8" y="318.6" width="5.5" height="21.4" rx="1.5" fill="#2a8a3e"/>
+<rect x="346.3" y="329.2" width="5.5" height="10.8" rx="1.5" fill="#2a8a3e"/>
+<rect x="353.8" y="246.7" width="5.5" height="93.3" rx="1.5" fill="#2a8a3e"/>
+<rect x="361.3" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="368.8" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="376.3" y="310.1" width="5.5" height="29.9" rx="1.5" fill="#2a8a3e"/>
+<rect x="383.8" y="306.6" width="5.5" height="33.4" rx="1.5" fill="#2a8a3e"/>
+<rect x="391.3" y="304.3" width="5.5" height="35.7" rx="1.5" fill="#2a8a3e"/>
+<rect x="398.8" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="406.3" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="413.8" y="291.1" width="5.5" height="48.9" rx="1.5" fill="#2a8a3e"/>
+<rect x="421.3" y="332.1" width="5.5" height="7.9" rx="1.5" fill="#2a8a3e"/>
+<rect x="428.8" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="436.3" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="443.8" y="171.7" width="5.5" height="168.3" rx="1.5" fill="#b6c0cc"/>
+<rect x="451.4" y="336.8" width="5.5" height="3.2" rx="1.5" fill="#b6c0cc"/>
+<rect x="458.9" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="466.4" y="264.1" width="5.5" height="75.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="473.9" y="328.4" width="5.5" height="11.6" rx="1.5" fill="#b6c0cc"/>
+<rect x="481.4" y="239.1" width="5.5" height="100.9" rx="1.5" fill="#b6c0cc"/>
+<rect x="488.9" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="496.4" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="503.9" y="337.9" width="5.5" height="2.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="511.4" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="518.9" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<rect x="526.4" y="328.4" width="5.5" height="11.6" rx="1.5" fill="#b6c0cc"/>
+<rect x="533.9" y="249.9" width="5.5" height="90.1" rx="1.5" fill="#b6c0cc"/>
+<rect x="541.4" y="305.9" width="5.5" height="34.1" rx="1.5" fill="#2a8a3e"/>
+<rect x="548.9" y="326.8" width="5.5" height="13.2" rx="1.5" fill="#2a8a3e"/>
+<rect x="556.5" y="264.5" width="5.5" height="75.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="564.0" y="308.8" width="5.5" height="31.2" rx="1.5" fill="#2a8a3e"/>
+<rect x="571.5" y="294.7" width="5.5" height="45.3" rx="1.5" fill="#2a8a3e"/>
+<rect x="579.0" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="586.5" y="330.6" width="5.5" height="9.4" rx="1.5" fill="#2a8a3e"/>
+<rect x="594.0" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#2a8a3e"/>
+<rect x="601.5" y="338.5" width="5.5" height="1.5" rx="1.5" fill="#b6c0cc"/>
+<line x1="60" y1="340" x2="608" y2="340" stroke="#d0d7de"/>
+<text x="176.4" y="135.9" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328" >猜 &lt;|im_end|&gt;：19.61</text>
+<text x="446.6" y="163.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328" >猜 &lt;|im_start|&gt;：16.83</text>
+<text x="350.5" y="238.7" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e" >猜「球」：9.33</text>
+<text x="502.1" y="231.1" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328" >猜「货」：10.09</text>
+<path d="M62.0,348 V354 H320.7 V348" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<text x="191.4" y="372.0" text-anchor="middle" font-size="12" font-weight="700" fill="#57606a" >系统提示词 + 第一个问题</text>
+<path d="M324.7,348 V354 H433.3 V348" fill="none" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="379.0" y="372.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e" >回答①</text>
+<path d="M437.3,348 V354 H538.4 V348" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<text x="487.9" y="372.0" text-anchor="middle" font-size="12" font-weight="700" fill="#57606a" >追问</text>
+<path d="M542.4,348 V354 H598.5 V348" fill="none" stroke="#2a8a3e" stroke-width="1.5"/>
+<text x="570.5" y="372.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2a8a3e" >回答②</text>
+<rect x="56" y="400" width="14" height="14" rx="3" fill="#b6c0cc"/>
+<text x="76.0" y="412.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >遮掉，不算损失</text>
+<rect x="200" y="400" width="14" height="14" rx="3" fill="#2a8a3e"/>
+<text x="220.0" y="412.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >算损失</text>
+<text x="608.0" y="412.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e" >横轴：每个位置（按要猜的 token 归类）</text>
+<rect x="40" y="432" width="560" height="100" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="56.0" y="460.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328" >不加掩码：73 个位置平均 3.81　　加掩码：回答的 23 个位置平均 2.26</text>
+<text x="56.0" y="486.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >被遮掉的 50 个位置平均 4.52：问题本来就猜不准，模板位置更是高得离谱；</text>
+<text x="56.0" y="510.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >回答里损失高的地方（比如「球」），正是这条数据要教给它的东西</text>
+</svg>

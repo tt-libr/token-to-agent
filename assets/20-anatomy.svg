@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="604" viewBox="0 0 640 604" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="604" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">模型眼里，工具只是一份说明书</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">它看不到你的代码；名字、描述、参数、返回结果，都是 prompt</text>
+<rect x="40.0" y="96.0" width="560.0" height="80.0" rx="12" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.5"/>
+<rect x="40" y="96" width="6" height="80" rx="3" fill="#3b6fd8"/>
+<text x="60.0" y="124.0" text-anchor="start" font-size="16" font-weight="700" fill="#3b6fd8">名字</text>
+<text x="150.0" y="123.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">动词 + 对象；不用 query、handle 这种万能词；前缀统一</text>
+<text x="60.0" y="150.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" font-family="Menlo, Consolas, monospace">hold_book</text>
+<rect x="40.0" y="188.0" width="560.0" height="124.0" rx="12" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.5"/>
+<rect x="40" y="188" width="6" height="124" rx="3" fill="#2a8a3e"/>
+<text x="60.0" y="216.0" text-anchor="start" font-size="16" font-weight="700" fill="#2a8a3e">描述</text>
+<text x="150.0" y="215.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">做什么、什么时候用（写进顾客的说法）、不做什么、限制</text>
+<text x="60.0" y="242.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">把一本店里有货的书先留着，保留到第二天打烊。</text>
+<text x="60.0" y="264.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">顾客说「帮我留着」「先别卖」「预留一本」时用。</text>
+<text x="60.0" y="286.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">没货的书留不了，要用 create_reservation 预订。</text>
+<rect x="40.0" y="324.0" width="560.0" height="80.0" rx="12" fill="#fff6e5" stroke="#c97a12" stroke-width="1.5"/>
+<rect x="40" y="324" width="6" height="80" rx="3" fill="#c97a12"/>
+<text x="60.0" y="352.0" text-anchor="start" font-size="16" font-weight="700" fill="#c97a12">参数</text>
+<text x="150.0" y="351.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">模型从对话里拿得到；能选就别让它写；不该它填的别放</text>
+<text x="60.0" y="378.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" font-family="Menlo, Consolas, monospace">title：书名，比如 三体（编号由程序转换）</text>
+<rect x="40.0" y="416.0" width="560.0" height="102.0" rx="12" fill="#f1ecfb" stroke="#7a4fc9" stroke-width="1.5"/>
+<rect x="40" y="416" width="6" height="102" rx="3" fill="#7a4fc9"/>
+<text x="60.0" y="444.0" text-anchor="start" font-size="16" font-weight="700" fill="#7a4fc9">返回结果</text>
+<text x="150.0" y="443.0" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">只给需要的字段，翻成人话；错误信息要能指导下一步</text>
+<text x="60.0" y="470.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" font-family="Menlo, Consolas, monospace">{"结果": "已留好一本《球状闪电》"}</text>
+<text x="60.0" y="492.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328" font-family="Menlo, Consolas, monospace">出错："《流浪地球》现在没货，留不了，可以预订"</text>
+<rect x="40.0" y="530.0" width="560.0" height="52.0" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.0"/>
+<text x="320.0" y="562.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">写工具说明，就是在写 prompt：15 篇「把话说清楚」全都适用</text>
+</svg>

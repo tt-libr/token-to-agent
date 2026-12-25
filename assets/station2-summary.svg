@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="760" rx="16" fill="#ffffff"/>
+<text x="500.0" y="50.0" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">第 2 站：大模型怎么练成助手，一张图看懂</text>
+<text x="500.0" y="82.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">左边：练什么，一步步从接话变成助手　右边：改哪些参数、怎么装进自己的电脑</text>
+<text x="40.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">练什么：从接话到助手</text>
+<rect x="40" y="134" width="560" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.8"/>
+<rect x="40" y="134" width="6" height="84" rx="3" fill="#57606a"/>
+<text x="60.0" y="162.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">基座模型：只会接话</text>
+<rect x="529" y="143" width="59" height="22" rx="11" fill="#57606a"/>
+<text x="558.5" y="159.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">第 1 站</text>
+<text x="60.0" y="188.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">预训练读遍互联网，学会了知识，但只会往下续写</text>
+<text x="60.0" y="211.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">问「有没有像《三体》这样的科幻小说？」，它写成一段介绍</text>
+<line x1="320" y1="218" x2="320" y2="236" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="238" width="560" height="108" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="238" width="6" height="108" rx="3" fill="#3b6fd8"/>
+<text x="60.0" y="266.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① SFT：照着标准回答学</text>
+<rect x="556" y="247" width="32" height="22" rx="11" fill="#3b6fd8"/>
+<text x="572.0" y="263.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">09</text>
+<text x="60.0" y="292.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">数据：问题 + 标准回答，套进对话模板</text>
+<text x="60.0" y="315.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">只有回答部分算损失；几万条就够，教的是「怎么说」</text>
+<text x="60.0" y="338.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">来源：人写，或让强模型合成（蒸馏）；答完会停</text>
+<line x1="320" y1="346" x2="320" y2="364" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="366" width="560" height="300" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="40" y="366" width="6" height="300" rx="3" fill="#c97a12"/>
+<text x="60.0" y="394.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 学会「哪个回答更好」</text>
+<rect x="529" y="375" width="59" height="22" rx="11" fill="#c97a12"/>
+<text x="558.5" y="391.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">10–12</text>
+<text x="60.0" y="418.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">「更好」写不成标准答案，但人能比较：A 比 B 好</text>
+<rect x="60" y="432" width="520" height="70" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="76.0" y="456.0" text-anchor="start" font-size="14" font-weight="700" fill="#c97a12">RLHF（PPO）</text>
+<text x="566.0" y="456.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">10 篇</text>
+<text x="76.0" y="476.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">人比较 → 训练奖励模型 → 模型自己写、打分、按分数改</text>
+<text x="76.0" y="495.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">KL 绳子拴住不许跑偏；要开 4 个模型</text>
+<rect x="60" y="508" width="520" height="70" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="76.0" y="532.0" text-anchor="start" font-size="14" font-weight="700" fill="#c97a12">DPO</text>
+<text x="566.0" y="532.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">11 篇</text>
+<text x="76.0" y="552.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">不要奖励模型：直接用「A 比 B 好」训练</text>
+<text x="76.0" y="571.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">倍数当分数；只管拉开差距，好回答不一定涨</text>
+<rect x="60" y="584" width="520" height="70" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="76.0" y="608.0" text-anchor="start" font-size="14" font-weight="700" fill="#c97a12">GRPO</text>
+<text x="566.0" y="608.0" text-anchor="end" font-size="12" font-weight="400" fill="#8b949e">12 篇</text>
+<text x="76.0" y="628.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">不要价值模型：一道题写一组，和平均分比</text>
+<text x="76.0" y="647.0" text-anchor="start" font-size="12.5" font-weight="400" fill="#57606a">能核对答案就用程序判分；DeepSeek-R1 靠它学会先想再答</text>
+<line x1="320" y1="666" x2="320" y2="684" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="686" width="560" height="44" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="714.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">结果：指令模型，会回答、懂规矩；推理模型还会先想再答</text>
+<text x="630.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">怎么练得起、跑得动</text>
+<rect x="630" y="134" width="330" height="200" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="630" y="134" width="6" height="200" rx="3" fill="#2a8a3e"/>
+<text x="650.0" y="162.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">LoRA：只练一小块</text>
+<rect x="916" y="143" width="32" height="22" rx="11" fill="#2a8a3e"/>
+<text x="932.0" y="159.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">13</text>
+<text x="650.0" y="188.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">原参数冻住，只练一份「调价单」</text>
+<text x="650.0" y="211.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">调价 = 涨幅 × 倍数，16 个数 8 个就能记</text>
+<text x="650.0" y="234.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">练 7B：全量 112 GB → LoRA 约 14 GB</text>
+<text x="650.0" y="257.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">练完可合并；一个模型配多份调价单</text>
+<text x="650.0" y="280.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">适合换说话方式，不适合灌新知识</text>
+<text x="650.0" y="303.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">QLoRA = 量化 + LoRA，16 GB 显卡就够</text>
+<rect x="630" y="350" width="330" height="200" rx="10" fill="#f1ecfb" stroke="#7048c8" stroke-width="1.8"/>
+<rect x="630" y="350" width="6" height="200" rx="3" fill="#7048c8"/>
+<text x="650.0" y="378.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">量化：存得更粗</text>
+<rect x="916" y="359" width="32" height="22" rx="11" fill="#7048c8"/>
+<text x="932.0" y="375.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">14</text>
+<text x="650.0" y="404.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">大小 = 参数个数 × 每个数占几个字节</text>
+<text x="650.0" y="427.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">4 位 = 16 个档位，每个数挑最近一档</text>
+<text x="650.0" y="450.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">每 32 个数一组，不被个别大数拖累</text>
+<text x="650.0" y="473.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">8 位几乎无损，4 位是首选</text>
+<text x="650.0" y="496.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">3 位以下突然变笨，模型越小越明显</text>
+<text x="650.0" y="519.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">内存一样：大模型压一压，胜过小模型</text>
+<rect x="630" y="566" width="330" height="164" rx="10" fill="#ffffff" stroke="#cf4a42" stroke-width="1.5"/>
+<rect x="630" y="566" width="6" height="164" rx="3" fill="#cf4a42"/>
+<text x="650.0" y="594.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">贯穿这一站的三句话</text>
+<text x="650.0" y="622.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 每种训练都是前向、损失、反向、改参数，</text>
+<text x="650.0" y="647.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">　变的只是损失怎么算、改哪些参数</text>
+<text x="650.0" y="672.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 数据里有什么规律，模型就学什么</text>
+<text x="650.0" y="697.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">• 奖励模型只学得到标注员判断得出的东西</text>
+</svg>

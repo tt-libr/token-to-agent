@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="702" viewBox="0 0 1000 702" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="702" rx="16" fill="#ffffff"/>
+<text x="500.0" y="50.0" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">第 4 站：让模型用上工具，一张图看懂</text>
+<text x="500.0" y="82.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">左边：一次工具调用从提问到回复的全过程　右边：设计、把关、接入时要守的规矩</text>
+<text x="40.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">一次工具调用的全过程</text>
+<rect x="40" y="134" width="560" height="44" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="162.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">顾客：我订的《流浪地球》到了吗？预订号 Y0012</text>
+<line x1="320" y1="178" x2="320" y2="196" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="198" width="560" height="66" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<rect x="40" y="198" width="6" height="66" rx="3" fill="#c97a12"/>
+<text x="62.0" y="225.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">① Host 启动 Server，问 tools/list</text>
+<rect x="555.0" y="207" width="31.0" height="22" rx="11" fill="#c97a12"/>
+<text x="570.5" y="223.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">21</text>
+<text x="62.0" y="250.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">汇成一张工具清单，名字前加 Server 名：bookstore__…</text>
+<line x1="320" y1="264" x2="320" y2="282" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="284" width="560" height="66" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="40" y="284" width="6" height="66" rx="3" fill="#2a8a3e"/>
+<text x="62.0" y="311.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">② 清单交给模型，第一次请求</text>
+<rect x="529.5" y="293" width="56.5" height="22" rx="11" fill="#2a8a3e"/>
+<text x="557.8" y="309.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">19·20</text>
+<text x="62.0" y="336.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">名字、描述、参数全是写给模型看的 prompt</text>
+<line x1="320" y1="350" x2="320" y2="368" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="370" width="560" height="66" rx="10" fill="#f1ecfb" stroke="#7048c8" stroke-width="1.8"/>
+<rect x="40" y="370" width="6" height="66" rx="3" fill="#7048c8"/>
+<text x="62.0" y="397.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">③ 模型写申请单</text>
+<rect x="555.0" y="379" width="31.0" height="22" rx="11" fill="#7048c8"/>
+<text x="570.5" y="395.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">19</text>
+<text x="62.0" y="422.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">bookstore__get_reservation(Y0012)；finish_reason = tool_calls</text>
+<line x1="320" y1="436" x2="320" y2="454" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="456" width="560" height="66" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="40" y="456" width="6" height="66" rx="3" fill="#3b6fd8"/>
+<text x="62.0" y="483.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">④ 程序检查，Host 发 tools/call</text>
+<rect x="529.5" y="465" width="56.5" height="22" rx="11" fill="#3b6fd8"/>
+<text x="557.8" y="481.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">19·21</text>
+<text x="62.0" y="508.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">参数对不对、是不是这位顾客的；改数据先确认</text>
+<line x1="320" y1="522" x2="320" y2="540" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="542" width="560" height="66" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="40" y="542" width="6" height="66" rx="3" fill="#2a8a3e"/>
+<text x="62.0" y="569.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">⑤ 结果拼回前文，第二次请求</text>
+<rect x="529.5" y="551" width="56.5" height="22" rx="11" fill="#2a8a3e"/>
+<text x="557.8" y="567.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">19·20</text>
+<text x="62.0" y="594.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">整段对话一起发回去：模型没有记忆</text>
+<line x1="320" y1="608" x2="320" y2="626" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="628" width="560" height="44" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="60.0" y="656.0" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">回复：到了。《流浪地球》12月23日到店，为您保留到12月30日。</text>
+<text x="630.0" y="122.0" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">要守的规矩</text>
+<rect x="630" y="134" width="330" height="156" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<rect x="630" y="134" width="6" height="156" rx="3" fill="#2a8a3e"/>
+<text x="652.0" y="162.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">设计工具</text>
+<rect x="917.0" y="143" width="31.0" height="22" rx="11" fill="#2a8a3e"/>
+<text x="932.5" y="159.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">20</text>
+<text x="652.0" y="188.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">名字：动词 + 对象</text>
+<text x="652.0" y="210.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">描述：做什么、什么时候用、</text>
+<text x="652.0" y="232.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">　　　不做什么、有什么限制</text>
+<text x="652.0" y="254.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">参数：从对话里拿得到；能选就别写</text>
+<text x="652.0" y="276.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">错误：写清发生了什么、下一步</text>
+<rect x="630" y="302" width="330" height="112" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<rect x="630" y="302" width="6" height="112" rx="3" fill="#3b6fd8"/>
+<text x="652.0" y="330.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">程序把关</text>
+<rect x="917.0" y="311" width="31.0" height="22" rx="11" fill="#3b6fd8"/>
+<text x="932.5" y="327.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">19</text>
+<text x="652.0" y="356.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">申请单是字符串，先解析再检查</text>
+<text x="652.0" y="378.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">顾客是谁由程序定，不让模型填</text>
+<text x="652.0" y="400.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">改数据先确认；权限写死在代码里</text>
+<rect x="630" y="426" width="330" height="112" rx="10" fill="#fdecea" stroke="#cf4a42" stroke-width="1.8"/>
+<rect x="630" y="426" width="6" height="112" rx="3" fill="#cf4a42"/>
+<text x="652.0" y="454.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">接入 MCP Server</text>
+<rect x="917.0" y="435" width="31.0" height="22" rx="11" fill="#cf4a42"/>
+<text x="932.5" y="451.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">21</text>
+<text x="652.0" y="480.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">本地 Server = 你电脑上的一个程序</text>
+<text x="652.0" y="502.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">工具说明也会藏坏话（工具投毒）</text>
+<text x="652.0" y="524.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#57606a">只装信得过的，只给最小的权限</text>
+<rect x="630" y="550" width="330" height="122" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="650.0" y="580.0" text-anchor="start" font-size="16" font-weight="700" fill="#1f2328">一句话</text>
+<text x="650.0" y="608.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">模型只写申请单，动手的是程序；</text>
+<text x="650.0" y="632.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">说明写给模型看，它看不到你的代码；</text>
+<text x="650.0" y="656.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328">MCP 让工具写一次，哪个应用都能接。</text>
+</svg>

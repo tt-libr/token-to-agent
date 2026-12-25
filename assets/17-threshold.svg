@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="568" viewBox="0 0 640 568" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="568" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">门槛设在哪：拿自己的数据试出来</text>
+<text x="320.0" y="72.0" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">6 个问题 × 22 块资料，一共 132 个相似度（bge-small-zh-v1.5）</text>
+<line x1="282.0" y1="96" x2="282.0" y2="384" stroke="#3b6fd8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="288.0" y="106.0" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8">门槛 0.40</text>
+<text x="40.0" y="110.0" text-anchor="start" font-size="14" font-weight="700" fill="#2a8a3e" stroke="#ffffff" stroke-width="5" paint-order="stroke">✓ 能回答问题的块（8 个）</text>
+<circle cx="339.2" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="446.7" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="401.4" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="430.4" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="417.7" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="563.3" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="393.7" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<circle cx="319.5" cy="140.0" r="6" fill="#2a8a3e" fill-opacity="0.85" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="206.0" text-anchor="start" font-size="14" font-weight="700" fill="#cf4a42" stroke="#ffffff" stroke-width="5" paint-order="stroke">✗ 回答不了的块（102 个）</text>
+<circle cx="352.0" cy="244.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="323.7" cy="242.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="314.5" cy="234.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="309.6" cy="230.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="269.3" cy="236.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="262.9" cy="233.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="255.9" cy="242.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="249.5" cy="231.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="241.0" cy="235.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="229.0" cy="238.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="224.8" cy="245.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="221.9" cy="236.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="212.7" cy="230.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="208.5" cy="242.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="201.4" cy="238.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="191.5" cy="230.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="191.5" cy="245.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="187.3" cy="247.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="164.7" cy="243.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="164.0" cy="245.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="162.6" cy="231.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="322.3" cy="241.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="320.9" cy="245.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="313.1" cy="240.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="307.4" cy="235.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="302.5" cy="226.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="284.1" cy="234.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="282.0" cy="238.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="264.3" cy="245.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="262.9" cy="247.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="262.2" cy="235.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="261.5" cy="244.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="254.4" cy="230.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="253.7" cy="243.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="246.7" cy="237.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="245.3" cy="224.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="230.4" cy="241.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="219.8" cy="233.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="208.5" cy="243.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="149.1" cy="240.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="143.5" cy="224.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="389.4" cy="235.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="355.5" cy="244.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="352.0" cy="229.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="344.2" cy="231.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="341.4" cy="244.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="337.8" cy="228.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="337.8" cy="237.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="329.3" cy="229.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="327.2" cy="247.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="320.2" cy="243.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="312.4" cy="234.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="310.3" cy="225.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="299.7" cy="231.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="298.3" cy="236.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="286.2" cy="246.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="286.2" cy="226.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="262.2" cy="237.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="237.5" cy="241.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="231.1" cy="237.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="210.6" cy="243.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="450.2" cy="237.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="441.0" cy="247.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="438.2" cy="238.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="402.1" cy="238.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="342.1" cy="234.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="329.3" cy="238.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="321.6" cy="233.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="314.5" cy="237.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="310.3" cy="231.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="291.2" cy="228.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="290.5" cy="228.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="280.6" cy="238.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="274.9" cy="239.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="268.6" cy="235.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="266.5" cy="226.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="245.3" cy="242.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="241.7" cy="245.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="235.4" cy="246.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="233.9" cy="244.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="226.2" cy="245.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="223.3" cy="246.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="424.0" cy="237.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="381.6" cy="233.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="376.7" cy="240.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="371.0" cy="230.6" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="366.8" cy="243.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="365.4" cy="244.4" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="359.7" cy="245.5" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="323.0" cy="238.2" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="318.7" cy="246.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="312.4" cy="237.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="311.0" cy="234.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="307.4" cy="239.8" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="293.3" cy="247.9" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="275.6" cy="246.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="273.5" cy="243.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="273.5" cy="226.0" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="268.6" cy="238.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="266.5" cy="235.7" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="253.0" cy="239.1" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="202.1" cy="244.3" r="6" fill="#cf4a42" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<text x="40.0" y="302.0" text-anchor="start" font-size="14" font-weight="700" fill="#8b949e" stroke="#ffffff" stroke-width="5" paint-order="stroke">✗「老板叫什么」：资料里根本没有（22 个）</text>
+<circle cx="236.8" cy="325.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="226.9" cy="337.6" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="209.9" cy="322.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="209.2" cy="325.3" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="207.1" cy="339.1" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="200.7" cy="328.0" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="199.3" cy="339.6" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="198.6" cy="322.4" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="196.5" cy="323.5" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="185.9" cy="336.7" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="183.8" cy="321.1" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="181.7" cy="333.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="178.1" cy="341.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="173.9" cy="332.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="171.1" cy="336.3" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="169.6" cy="320.6" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="166.8" cy="335.2" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="165.4" cy="334.6" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="160.5" cy="333.8" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="159.0" cy="329.4" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="155.5" cy="328.9" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<circle cx="121.6" cy="343.5" r="6" fill="#8b949e" fill-opacity="0.45" stroke="#ffffff" stroke-width="1"/>
+<text x="313.5" y="168.0" text-anchor="start" font-size="12" font-weight="700" fill="#2a8a3e" stroke="#ffffff" stroke-width="5" paint-order="stroke">营业时间 0.453（周一那题，没进前 3）</text>
+<text x="450.2" y="268.0" text-anchor="middle" font-size="12" font-weight="700" fill="#cf4a42">最高 0.638</text>
+<text x="236.8" y="362.0" text-anchor="middle" font-size="12" font-weight="700" fill="#57606a">最高 0.336</text>
+<line x1="70" y1="396" x2="600" y2="396" stroke="#57606a" stroke-width="1.5"/>
+<line x1="70.0" y1="396" x2="70.0" y2="402" stroke="#57606a"/>
+<text x="70.0" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.1</text>
+<line x1="140.7" y1="396" x2="140.7" y2="402" stroke="#57606a"/>
+<text x="140.7" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.2</text>
+<line x1="211.3" y1="396" x2="211.3" y2="402" stroke="#57606a"/>
+<text x="211.3" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.3</text>
+<line x1="282.0" y1="396" x2="282.0" y2="402" stroke="#57606a"/>
+<text x="282.0" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.4</text>
+<line x1="352.7" y1="396" x2="352.7" y2="402" stroke="#57606a"/>
+<text x="352.7" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.5</text>
+<line x1="423.3" y1="396" x2="423.3" y2="402" stroke="#57606a"/>
+<text x="423.3" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.6</text>
+<line x1="494.0" y1="396" x2="494.0" y2="402" stroke="#57606a"/>
+<text x="494.0" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.7</text>
+<line x1="564.7" y1="396" x2="564.7" y2="402" stroke="#57606a"/>
+<text x="564.7" y="420.0" text-anchor="middle" font-size="12" font-weight="400" fill="#8b949e">0.8</text>
+<rect x="40" y="440" width="560" height="104" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="58.0" y="470.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 0.40 挡住了「老板叫什么」的全部 22 块，程序直接说不清楚，不调大模型</text>
+<text x="58.0" y="498.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 回答不了的块最高到 0.638，比好几块有用的还高，门槛挡不住</text>
+<text x="58.0" y="526.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">• 门槛只挡得住「完全不沾边」的；长得像但答不了的，要靠后面的办法</text>
+</svg>

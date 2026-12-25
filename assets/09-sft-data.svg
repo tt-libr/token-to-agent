@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="782" viewBox="0 0 640 782" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a8a3e"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a4fc9"/></marker></defs>
+<rect width="640" height="782" rx="16" fill="#ffffff"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">一份 SFT 训练数据：从原始对话到交给模型</text>
+<text x="320.0" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">以书店的一段两轮对话为例</text>
+<text x="40.0" y="110.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328" >① 原始数据：按顺序列出每句话是谁说的</text>
+<rect x="40" y="122" width="560" height="174" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="54.0" y="148.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">{"messages": [</text>
+<text x="54.0" y="170.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">  {"role": "system", "content": "你是街角书店的店员，回答要简短。"},</text>
+<text x="54.0" y="192.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">  {"role": "user", "content": "有没有像《三体》这样的科幻小说？"},</text>
+<text x="54.0" y="214.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">  {"role": "assistant", "content": "有，推荐《球状闪电》，也是刘慈欣写的。"},</text>
+<text x="54.0" y="236.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">  {"role": "user", "content": "店里有货吗？"},</text>
+<text x="54.0" y="258.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">  {"role": "assistant", "content": "有，还剩最后一本。"}</text>
+<text x="54.0" y="280.0" text-anchor="start" font-size="11.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">]}</text>
+<text x="320.0" y="320.0" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a" >↓ 套上对话模板（apply_chat_template）</text>
+<text x="40.0" y="350.0" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328" >② 拼成一整段文字：绿色是算损失的部分，其他全部遮掉</text>
+<rect x="40" y="362" width="560" height="280" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="56.0" y="375" width="106.4" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="60.0" y="390.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_start|&gt;</text>
+<text x="164.4" y="390.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">system</text>
+<text x="56.0" y="416.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">你是街角书店的店员，回答要简短。</text>
+<rect x="276.3" y="401" width="90.0" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="280.3" y="416.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_end|&gt;</text>
+<rect x="56.0" y="427" width="106.4" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="60.0" y="442.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_start|&gt;</text>
+<text x="164.4" y="442.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">user</text>
+<text x="56.0" y="468.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">有没有像《三体》这样的科幻小说？</text>
+<rect x="276.3" y="453" width="90.0" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="280.3" y="468.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_end|&gt;</text>
+<rect x="56.0" y="479" width="106.4" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="60.0" y="494.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_start|&gt;</text>
+<text x="164.4" y="494.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">assistant</text>
+<rect x="48" y="502" width="544" height="25" rx="4" fill="#2a8a3e" fill-opacity="0.16" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="56.0" y="520.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">有，推荐《球状闪电》，也是刘慈欣写的。</text>
+<rect x="317.6" y="505" width="90.0" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="321.6" y="520.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_end|&gt;</text>
+<rect x="56.0" y="531" width="106.4" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="60.0" y="546.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_start|&gt;</text>
+<text x="164.4" y="546.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">user</text>
+<text x="56.0" y="572.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">店里有货吗？</text>
+<rect x="138.6" y="557" width="90.0" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="142.6" y="572.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_end|&gt;</text>
+<rect x="56.0" y="583" width="106.4" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="60.0" y="598.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_start|&gt;</text>
+<text x="164.4" y="598.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">assistant</text>
+<rect x="48" y="606" width="544" height="25" rx="4" fill="#2a8a3e" fill-opacity="0.16" stroke="#2a8a3e" stroke-width="1.2"/>
+<text x="56.0" y="624.0" text-anchor="start" font-size="13.5" font-weight="400" fill="#1f2328" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">有，还剩最后一本。</text>
+<rect x="179.9" y="609" width="90.0" height="21" rx="4" fill="#7a4fc9" fill-opacity="0.14" stroke="#7a4fc9" stroke-width="1"/>
+<text x="183.9" y="624.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#7a4fc9" font-family="SF Mono, Menlo, Consolas, PingFang SC, monospace">&lt;|im_end|&gt;</text>
+<rect x="40" y="660" width="560" height="100" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="56.0" y="688.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >• 每一轮助手的回答都算，包括末尾的 &lt;|im_end|&gt;：模型在这里学会答完就停</text>
+<text x="56.0" y="712.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >• 系统提示词、顾客的话、&lt;|im_start|&gt;assistant 这些模板都不算</text>
+<text x="56.0" y="736.0" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328" >• 第二轮回答能看到第一轮的全部内容，模型就是这样学会联系上下文的</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="750" viewBox="0 0 640 750" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c97a12"/></marker><marker id="af" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/></marker></defs>
+<rect width="640" height="750" rx="16" fill="#ffffff"/>
+<text x="320" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">注意力的计算：以「它」为例</text>
+<text x="320" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#57606a">店员 → 《三体》→ 它，向量 = [像东西的程度, 像人的程度]</text>
+<rect x="40" y="92" width="560" height="112" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.8"/>
+<text x="56" y="118" text-anchor="start" font-size="15" font-weight="700" fill="#57606a">第 0 步：输入</text>
+<text x="56" y="146" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">词的向量：店员 [0, 1]　三体 [1, 0]　它 [0.5, 0.5]</text>
+<text x="56" y="172" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Q 参数表 [1, 0] / [1, 0]　K 参数表 [2, 0] / [0, 2]　V 参数表 [1, 0] / [0, 1]</text>
+<text x="56" y="192" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">（参数表 = 训练出来的规则；向量 × 表 = 第 1 个数 × 第 1 行 + 第 2 个数 × 第 2 行）</text>
+<line x1="320" y1="204" x2="320" y2="224" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="226" width="560" height="106" rx="10" fill="#eaf1fd" stroke="#3b6fd8" stroke-width="1.8"/>
+<text x="56" y="252" text-anchor="start" font-size="15" font-weight="700" fill="#3b6fd8">第 1 步：向量 × 参数表，得到 Q、K、V</text>
+<text x="56" y="276" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">它</text>
+<text x="120" y="276" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8">Q [1, 0]</text>
+<text x="240" y="276" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">K [1, 1]</text>
+<text x="360" y="276" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">V [0.5, 0.5]</text>
+<text x="56" y="296" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">三体</text>
+<text x="120" y="296" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8"></text>
+<text x="240" y="296" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">K [2, 0]</text>
+<text x="360" y="296" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">V [1, 0]</text>
+<text x="56" y="316" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">店员</text>
+<text x="120" y="316" text-anchor="start" font-size="13" font-weight="700" fill="#3b6fd8"></text>
+<text x="240" y="316" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">K [0, 2]</text>
+<text x="360" y="316" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">V [0, 1]</text>
+<text x="470" y="296" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">「它」的 Q：</text>
+<text x="470" y="314" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">在找像东西的词</text>
+<line x1="320" y1="332" x2="320" y2="352" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="354" width="560" height="100" rx="10" fill="#fff6e5" stroke="#c97a12" stroke-width="1.8"/>
+<text x="56" y="380" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">第 2 步：打分，「它」的 Q 和每个词的 K 做点积</text>
+<text x="56" y="412" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">店员：1×0 + 0×2</text>
+<text x="56" y="436" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">= 0</text>
+<text x="236" y="412" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">三体：1×2 + 0×0</text>
+<text x="236" y="436" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">= 2</text>
+<text x="416" y="412" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">它：1×1 + 0×1</text>
+<text x="416" y="436" text-anchor="start" font-size="15" font-weight="700" fill="#c97a12">= 1</text>
+<line x1="320" y1="454" x2="320" y2="474" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="476" width="560" height="118" rx="10" fill="#e8f5ec" stroke="#2a8a3e" stroke-width="1.8"/>
+<text x="56" y="502" text-anchor="start" font-size="15" font-weight="700" fill="#2a8a3e">第 3 步：softmax，把分数换成百分比</text>
+<text x="96" y="537" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">店员</text>
+<rect x="106" y="524" width="36" height="16" rx="3" fill="#a9d5b4"/>
+<text x="150" y="537" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">9%</text>
+<text x="96" y="559" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">三体</text>
+<rect x="106" y="546" width="268" height="16" rx="3" fill="#2a8a3e"/>
+<text x="382" y="559" text-anchor="start" font-size="13" font-weight="700" fill="#2a8a3e">67%</text>
+<text x="96" y="581" text-anchor="end" font-size="14" font-weight="400" fill="#1f2328">它</text>
+<rect x="106" y="568" width="96" height="16" rx="3" fill="#a9d5b4"/>
+<text x="210" y="581" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">24%</text>
+<text x="440" y="540" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">先取 e 的次方，</text>
+<text x="440" y="558" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">再按比例分，</text>
+<text x="440" y="576" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">差距会被拉大</text>
+<line x1="320" y1="594" x2="320" y2="614" stroke="#57606a" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="40" y="616" width="560" height="106" rx="10" fill="#fdeceb" stroke="#cf4a42" stroke-width="1.8"/>
+<text x="56" y="642" text-anchor="start" font-size="15" font-weight="700" fill="#cf4a42">第 4 步：按百分比混合每个词的 V</text>
+<text x="56" y="672" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">9% × [0, 1] + 67% × [1, 0] + 24% × [0.5, 0.5] = [0.79, 0.21]</text>
+<text x="56" y="700" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">「它」：[0.5, 0.5] → <tspan fill="#cf4a42" font-weight="700">[0.79, 0.21]</tspan>，明显偏向「东西」，后面猜「书架」就更准</text>
+</svg>
